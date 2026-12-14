@@ -1,0 +1,50 @@
+{
+  "utc": "2026-12-14T04:41:41.922045+00:00",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "lean_exe_sha256": "f567cc855e5f8006f65076bc813711d581edbae54f1d1d138462e7114351b532",
+  "modules": 178,
+  "mode": "Direct lean --trust=0. Recompiled the 178 project modules in dependency order against the pinned Mathlib build, then compiled Results.lean and a separate importing audit.",
+  "checks": {
+    "Results.lean": {
+      "sha256": "59e7dcb09b1f95e7ebc6bfe5b1062a9bcaaa1cca4c5b57e04fe19070aaa5d1c0",
+      "exit": 0
+    },
+    "Audit.lean": {
+      "sha256": "25ab76d7d27788128ae365f6091c489144e23feafc3a131ba9a206139752b7f5",
+      "exit": 0
+    }
+  },
+  "axioms": {
+    "Conjectures.Tfc.UniversalUniqueness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Conjectures.Tfc.Tf015": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TfcTf000.NewtonUniqueness.groundStateUniqueness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Conjectures.Tfc.NightSector": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TfcTf000.P2Fractional.original_fractional_p2_groundStateUniqueness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TfcTf000.P2Mass.original_p2_groundStateUniqueness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

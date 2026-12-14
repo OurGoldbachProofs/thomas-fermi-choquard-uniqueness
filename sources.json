@@ -1,0 +1,3091 @@
+{
+  "source": "CGandGameEngineLearner/goldbach-proofs",
+  "commit": "7fd82a3870157b2acefad9e0fb9aded106943596",
+  "modules": {
+    "Conjectures.Tfc.Remark11SphereTransport": {
+      "path": "lean/Conjectures/Tfc/Remark11SphereTransport.lean",
+      "sha256": "b421b9356cced6651eec07cce69cf2a28d8817af59d5297f164fa79bd49af310",
+      "git_blob": "42ec24d7d79f10ed3c59e2dcfac78828cb3064c8",
+      "provenance": [
+        "L-tfc-remark11-sphere-transport"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Remark11SphereTransport.Rodrigues",
+        "Conjectures.Tfc.Remark11SphereTransport.Stereo",
+        "Mathlib.Algebra.MvPolynomial.CommRing",
+        "Mathlib.Algebra.MvPolynomial.PDeriv",
+        "Mathlib.Algebra.Polynomial.Derivative",
+        "Mathlib.Analysis.Calculus.Deriv.Polynomial",
+        "Mathlib.Analysis.InnerProductSpace.PiL2",
+        "Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral",
+        "Mathlib.MeasureTheory.Constructions.HaarToSphere",
+        "Mathlib.MeasureTheory.Integral.IntegralEqImproper",
+        "Mathlib.MeasureTheory.Integral.Pi",
+        "Mathlib.MeasureTheory.Integral.Prod",
+        "Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace",
+        "Mathlib.RingTheory.MvPolynomial.Homogeneous",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Conjectures.Tfc.Remark11SphereTransport.Rodrigues": {
+      "path": "lean/Conjectures/Tfc/Remark11SphereTransport/Rodrigues.lean",
+      "sha256": "ac8fd945569d54164e8701a9c30111f6683bcbccfc51204d06ba576087cac075",
+      "git_blob": "623f40c94b64ba350b7e2ba8a105629cf0b8de0e",
+      "provenance": [
+        "L-tfc-remark11-sphere-transport"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Remark11SphereTransport.Stereo",
+        "Mathlib.Algebra.Polynomial.Derivative",
+        "Mathlib.Analysis.Calculus.Deriv.Polynomial",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Deriv",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Conjectures.Tfc.Remark11SphereTransport.Stereo": {
+      "path": "lean/Conjectures/Tfc/Remark11SphereTransport/Stereo.lean",
+      "sha256": "58cbb35d6d372ce8466010937fecef3d2407193092fc48c305ce593b76f4063f",
+      "git_blob": "27e797a53da2197713baf9e96b79558510085813",
+      "provenance": [
+        "L-tfc-remark11-sphere-transport"
+      ],
+      "imports": [
+        "Mathlib.Algebra.MvPolynomial.CommRing",
+        "Mathlib.Algebra.MvPolynomial.PDeriv",
+        "Mathlib.Algebra.Polynomial.Derivative",
+        "Mathlib.Analysis.Calculus.Deriv.Polynomial",
+        "Mathlib.Analysis.Calculus.FDeriv.Comp",
+        "Mathlib.Analysis.Calculus.FDeriv.Mul",
+        "Mathlib.Analysis.Calculus.FDeriv.Pow",
+        "Mathlib.Analysis.InnerProductSpace.PiL2",
+        "Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Deriv",
+        "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+        "Mathlib.MeasureTheory.Constructions.HaarToSphere",
+        "Mathlib.MeasureTheory.Constructions.Pi",
+        "Mathlib.MeasureTheory.Function.Jacobian",
+        "Mathlib.MeasureTheory.Function.JacobianOneDim",
+        "Mathlib.MeasureTheory.Integral.IntegralEqImproper",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+        "Mathlib.MeasureTheory.Integral.Pi",
+        "Mathlib.MeasureTheory.Integral.Prod",
+        "Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls",
+        "Mathlib.RingTheory.MvPolynomial.Homogeneous",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Conjectures.Tfc.SharedTwoMomentCrossing": {
+      "path": "lean/Conjectures/Tfc/SharedTwoMomentCrossing.lean",
+      "sha256": "86f90a201b8841132476f82bfce6aa9dcb4d0c2d2712a61b47b923675cbd580e",
+      "git_blob": "d451d14d30c8695bed57ab24bcf35a24ff8db240",
+      "provenance": [
+        "L-tfc-shared-two-moment-crossing"
+      ],
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "Conjectures.Tfc.Tf000": {
+      "path": "lean/Conjectures/Tfc/Tf000.lean",
+      "sha256": "2c5941a3e71d60af654c9e0ebd1b4c2a0713dd5d7b8998e126358684f46c58ed",
+      "git_blob": "6e9c1ee470951be5ed84d3a902c51b829ab6703c",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.OriginalRearrangement"
+      ]
+    },
+    "Conjectures.Tfc.Tf000.BallRadial": {
+      "path": "lean/Conjectures/Tfc/Tf000/BallRadial.lean",
+      "sha256": "f94d27c581180061ee4d28e95995875e7bf0f963325e2bdfd14a93fe7904c9e3",
+      "git_blob": "32f0d711980ef205dae64439d7e0fa1034e7d673",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.ReflectionDirection",
+        "Mathlib.MeasureTheory.Covering.BesicovitchVectorSpace",
+        "Mathlib.MeasureTheory.Covering.Differentiation",
+        "Mathlib.MeasureTheory.Integral.Average",
+        "Mathlib.Analysis.SpecificLimits.Basic",
+        "Mathlib.Topology.Order.LiminfLimsup",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Conjectures.Tfc.Tf000.BoundaryScalar": {
+      "path": "lean/Conjectures/Tfc/Tf000/BoundaryScalar.lean",
+      "sha256": "2617f31d750ae7d1d4aa29331d91176ae3b5b1cac672026fac33d1e81d3f7469",
+      "git_blob": "f480ccda941daf50df26d057fa83024fbf75069d",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Pow.Deriv",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Conjectures.Tfc.Tf000.ConstraintConsequences": {
+      "path": "lean/Conjectures/Tfc/Tf000/ConstraintConsequences.lean",
+      "sha256": "d99add7acdc867ba3be212f11a12497bab4b5254c3b7124ce38bfe5c75e48bfd",
+      "git_blob": "f540c5b75dfbca4eeca0acea7bf276ea03af8719",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.LocalIntegrability",
+        "Conjectures.Tfc.Tf000.RestorationConsumer",
+        "Conjectures.Tfc.Tf000.EquationEquivalence",
+        "Conjectures.Tfc.Tf000.KernelIntegrability",
+        "Mathlib.MeasureTheory.Integral.Prod"
+      ]
+    },
+    "Conjectures.Tfc.Tf000.Covariance": {
+      "path": "lean/Conjectures/Tfc/Tf000/Covariance.lean",
+      "sha256": "2d2ed389a6b4f24f70ef5d48364b1ef4a900e144f3d3836dbdfec15d2835f37a",
+      "git_blob": "529ac899c67555cabe1471a01e126f55aef7d4e2",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.Definitions",
+        "Mathlib.MeasureTheory.Measure.Haar.NormedSpace",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Conjectures.Tfc.Tf000.Definitions": {
+      "path": "lean/Conjectures/Tfc/Tf000/Definitions.lean",
+      "sha256": "d2c58bb39c56d06691fed5eae911cbda2d4c413ee46cdd07e9690db014b959f6",
+      "git_blob": "b18e09eaca9b1e583ef6369ba1bfc1450f31b491",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+        "Mathlib.MeasureTheory.Function.LpSeminorm.Basic",
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Conjectures.Tfc.Tf000.EquationEquivalence": {
+      "path": "lean/Conjectures/Tfc/Tf000/EquationEquivalence.lean",
+      "sha256": "37ff2be950494dd2335209a873736d6d520468ce43dfdf0918ee57a62de8658e",
+      "git_blob": "6c95abec8fd40a11b3a21771698c8280003300fa",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.LocalIntegrability",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Real"
+      ]
+    },
+    "Conjectures.Tfc.Tf000.FixedCostInteraction": {
+      "path": "lean/Conjectures/Tfc/Tf000/FixedCostInteraction.lean",
+      "sha256": "67df7a41beea62b0ff1ce8a850c857574c8321e2bfccf8e72d2ae090221950f0",
+      "git_blob": "ae0af2b7c2ea81eac3ddd157ff1d37f0b419e03e",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.InteractionPositivity",
+        "Conjectures.Tfc.Tf000.ConstraintConsequences"
+      ]
+    },
+    "Conjectures.Tfc.Tf000.FullPSymmetry": {
+      "path": "lean/Conjectures/Tfc/Tf000/FullPSymmetry.lean",
+      "sha256": "d9818642fd8cf2ac49c9f16d7d400d6aa43fcc9c00df00a18c7665909f050d86",
+      "git_blob": "d59c18f23b65b291e83c7d3513a7d9e0e4feb066",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.OriginalSymmetry",
+        "Conjectures.Tfc.Tf000.FixedCostInteraction",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Conjectures.Tfc.Tf000.GroundPolarization": {
+      "path": "lean/Conjectures/Tfc/Tf000/GroundPolarization.lean",
+      "sha256": "34ce100d2d01398d14039c19837726ffdc2aafbd92b63be9fb127f856310676b",
+      "git_blob": "345172bb62cdd7a64d25400b0390bfc127165cb1",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.PolarizationOrbit",
+        "Conjectures.Tfc.Tf000.PolarizationTransform",
+        "Mathlib.MeasureTheory.Measure.Prod",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Conjectures.Tfc.Tf000.HalfspacePolarization": {
+      "path": "lean/Conjectures/Tfc/Tf000/HalfspacePolarization.lean",
+      "sha256": "a0150948c173ef1ba862434831b1a73aa01a2b8d802bf934bd38423ee1953fe0",
+      "git_blob": "2a1258af3e4cf3c32371494d27053f4d1f82cfb5",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.FixedCostInteraction",
+        "Mathlib.Analysis.InnerProductSpace.Projection.Reflection",
+        "Mathlib.MeasureTheory.Group.Measure",
+        "Mathlib.MeasureTheory.Group.MeasurableEquiv",
+        "Mathlib.MeasureTheory.Function.LpSeminorm.TriangleInequality",
+        "Mathlib.MeasureTheory.Integral.Bochner.Set",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Conjectures.Tfc.Tf000.InteractionPositivity": {
+      "path": "lean/Conjectures/Tfc/Tf000/InteractionPositivity.lean",
+      "sha256": "b7787039a416b31f9d2441738fdccce92c6d0d089d7f929ec186cc52c7154933",
+      "git_blob": "bba7b1000f860b3e59a1d17f24d22ced408711a9",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.UniversalIntegrability",
+        "Conjectures.Tfc.Tf000.RestorationConsumer",
+        "Mathlib.MeasureTheory.Measure.Prod"
+      ]
+    },
+    "Conjectures.Tfc.Tf000.KernelIntegrability": {
+      "path": "lean/Conjectures/Tfc/Tf000/KernelIntegrability.lean",
+      "sha256": "fe4851e71ac1e43b89b1564158ce59ad77f9e54a38e4af2a99bd6eac4543cdd7",
+      "git_blob": "040c5e1058d977c3ac5c776d1999c151830dc0ef",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.Definitions",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Integral",
+        "Mathlib.MeasureTheory.Group.Integral",
+        "Mathlib.MeasureTheory.Function.L1Space.Integrable",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Conjectures.Tfc.Tf000.LocalIntegrability": {
+      "path": "lean/Conjectures/Tfc/Tf000/LocalIntegrability.lean",
+      "sha256": "79f26e419d0c4ae23cd1082af58b687f38f19b0db1152edf5286ad39af13b07d",
+      "git_blob": "51c2cdf3ef61710c96e65104e7d880d024a5d6d9",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.Definitions",
+        "Mathlib.MeasureTheory.Function.L1Space.Integrable",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.NormNum"
+      ]
+    },
+    "Conjectures.Tfc.Tf000.OriginalRearrangement": {
+      "path": "lean/Conjectures/Tfc/Tf000/OriginalRearrangement.lean",
+      "sha256": "bb14ab1cff26865638a0334b5859ae14853f8a0d191acfb1564ecfc74e85e37a",
+      "git_blob": "195d1f299b5aa17e2ef4d49e868571342c30f54d",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.FullPSymmetry",
+        "Mathlib.Probability.IdentDistrib",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Conjectures.Tfc.Tf000.OriginalSymmetry": {
+      "path": "lean/Conjectures/Tfc/Tf000/OriginalSymmetry.lean",
+      "sha256": "c5d8b1212875e39ae26626cbb7329bf333d658b458f0f328ae761c9f024a0a1e",
+      "git_blob": "4dae26d53a9ff33fb8397ff13916142228b0ba00",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.BallRadial",
+        "Conjectures.Tfc.Tf000.RadialBoundary",
+        "Conjectures.Tfc.Tf000.ShellAverages",
+        "Conjectures.Tfc.Tf000.Representatives",
+        "Mathlib.Analysis.SpecialFunctions.Sqrt",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Conjectures.Tfc.Tf000.PolarizationAlgebra": {
+      "path": "lean/Conjectures/Tfc/Tf000/PolarizationAlgebra.lean",
+      "sha256": "88f89f43b616826f6ac53944200c4fb10a31264684753bf55c41b1dbc319b56d",
+      "git_blob": "c635ff3d750c107cbdc7b08cb019ebc23f190250",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.HalfspacePolarization",
+        "Mathlib.MeasureTheory.Measure.Prod",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Conjectures.Tfc.Tf000.PolarizationOrbit": {
+      "path": "lean/Conjectures/Tfc/Tf000/PolarizationOrbit.lean",
+      "sha256": "8a5172c23836f07a8d2c5f7938f41d1639bf2c2581f2cceb9e02ee52d884a266",
+      "git_blob": "460cefcdb350aa874a0aa198c57d8a5902e98eb7",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.PolarizationAlgebra",
+        "Conjectures.Tfc.Tf000.PolarizationTransform",
+        "Mathlib.MeasureTheory.Measure.Prod",
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Conjectures.Tfc.Tf000.PolarizationTransform": {
+      "path": "lean/Conjectures/Tfc/Tf000/PolarizationTransform.lean",
+      "sha256": "7bbfd2bdc6554093af902aa3cf18a0f37191ba3404183b45d73aa9d4ca0317d8",
+      "git_blob": "c09f73868f0b0522e59e27a845d36b614553c2e5",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.LocalIntegrability",
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "Mathlib.Dynamics.Ergodic.MeasurePreserving",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.Linarith"
+      ]
+    },
+    "Conjectures.Tfc.Tf000.RadialBoundary": {
+      "path": "lean/Conjectures/Tfc/Tf000/RadialBoundary.lean",
+      "sha256": "1f910082675623124748aa28c5d3f06cd07b87b85c1ba105776dc21529d73a1d",
+      "git_blob": "749ea266a28526f36caa71a1596858386745cb89",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.RieszSplitLp",
+        "Conjectures.Tfc.Tf000.Representatives",
+        "Conjectures.Tfc.Tf000.BoundaryScalar",
+        "Mathlib.MeasureTheory.Group.Measure",
+        "Mathlib.Analysis.Normed.Module.RCLike.Real",
+        "Mathlib.Topology.Order.LeftRightLim",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Conjectures.Tfc.Tf000.ReflectionCenter": {
+      "path": "lean/Conjectures/Tfc/Tf000/ReflectionCenter.lean",
+      "sha256": "fa7b487ff6f8691a08a59fdec6212d27d524dc90102718a965bab09200aabe34",
+      "git_blob": "b534aac300b502497ba8c717f8069972d2c16ff8",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.ReflectionMass",
+        "Mathlib.Analysis.InnerProductSpace.PiL2",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Conjectures.Tfc.Tf000.ReflectionDirection": {
+      "path": "lean/Conjectures/Tfc/Tf000/ReflectionDirection.lean",
+      "sha256": "6c67ed4a27e8568412fa721399bda4e11b4420683c47d8ae6c1884bd4f82e8ad",
+      "git_blob": "2b6cbcd4a9191417837c7a3404082af9df0c11f0",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.ReflectionCenter",
+        "Mathlib.Order.Filter.AtTopBot.Field",
+        "Mathlib.Order.Filter.AtTopBot.Archimedean",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Conjectures.Tfc.Tf000.ReflectionMass": {
+      "path": "lean/Conjectures/Tfc/Tf000/ReflectionMass.lean",
+      "sha256": "d2946b4fdeb3e10adbab4d0b4397c1a474d07e82dc7d203cf26f2e4126b08bad",
+      "git_blob": "a197ce312be86659a52bada8cf53f04265898f2b",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.GroundPolarization",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+        "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+        "Mathlib.Topology.Order.IntermediateValue",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Conjectures.Tfc.Tf000.Representatives": {
+      "path": "lean/Conjectures/Tfc/Tf000/Representatives.lean",
+      "sha256": "e9a862c36edf8421fb09d0394696e00e0e0d1ed66081527b1d9772663eb22832",
+      "git_blob": "6e76b1b2c1bc5b756c5dce6b2d73b4dda09e9980",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.EquationEquivalence",
+        "Mathlib.MeasureTheory.Group.Integral"
+      ]
+    },
+    "Conjectures.Tfc.Tf000.Restoration": {
+      "path": "lean/Conjectures/Tfc/Tf000/Restoration.lean",
+      "sha256": "4dd6ef1dea640cdad2d754544fc546e8178478901ce37bb4a247141584fc37ba",
+      "git_blob": "4fc452aadbdb3c75bd9839ff9435fc65355f1e5c",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "Conjectures.Tfc.Tf000.RestorationConsumer": {
+      "path": "lean/Conjectures/Tfc/Tf000/RestorationConsumer.lean",
+      "sha256": "28e08339bda4731204cc845e59f16fbd006af1073b50918a7b4bd888606c08ee",
+      "git_blob": "904ef5d7b9d8655aac19586619386573725d497c",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.Covariance",
+        "Conjectures.Tfc.Tf000.Restoration"
+      ]
+    },
+    "Conjectures.Tfc.Tf000.RieszSplitLp": {
+      "path": "lean/Conjectures/Tfc/Tf000/RieszSplitLp.lean",
+      "sha256": "834135317c5b6ae37c28f99d398f6ffd966621fd7a9dc4d74a192e810bebaba6",
+      "git_blob": "ef03e6c3ffb16c6d4e0c0f1009173238625a4034",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.KernelIntegrability",
+        "Conjectures.Tfc.Tf000.LocalIntegrability",
+        "Mathlib.Analysis.SpecialFunctions.ImproperIntegrals",
+        "Mathlib.MeasureTheory.Function.LpSeminorm.Indicator",
+        "Mathlib.MeasureTheory.Function.LpSpace.Basic",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Conjectures.Tfc.Tf000.ShellAverages": {
+      "path": "lean/Conjectures/Tfc/Tf000/ShellAverages.lean",
+      "sha256": "918c16cb3e2c9bbf8c2cfb378b9b0e16e9ba8dc84c05dd18c8c1396b6401c869",
+      "git_blob": "c8097b10f7a715246a1f6c4d92dd940093db078c",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.Definitions",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+        "Mathlib.MeasureTheory.Measure.Real",
+        "Mathlib.MeasureTheory.Integral.Bochner.Set",
+        "Mathlib.MeasureTheory.Integral.IntegrableOn",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Continuity",
+        "Mathlib.MeasureTheory.Function.SpecialFunctions.Basic",
+        "Mathlib.Topology.UniformSpace.HeineCantor",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Conjectures.Tfc.Tf000.UniversalIntegrability": {
+      "path": "lean/Conjectures/Tfc/Tf000/UniversalIntegrability.lean",
+      "sha256": "cad707f6cd6cfa630c330c36fbbde58fc5a9912c8402e871214fd5c6fefcfea3",
+      "git_blob": "8d4d0479dbaa0999d546890b842c9bbf0a2f4977",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.LocalIntegrability",
+        "Conjectures.Tfc.Tf000.KernelIntegrability",
+        "Conjectures.Tfc.Tf000.YoungEnergy",
+        "Conjectures.Tfc.Tf000.RieszSplitLp",
+        "Mathlib.MeasureTheory.Function.LpSeminorm.Indicator",
+        "Mathlib.MeasureTheory.Integral.Prod"
+      ]
+    },
+    "Conjectures.Tfc.Tf000.YoungEnergy": {
+      "path": "lean/Conjectures/Tfc/Tf000/YoungEnergy.lean",
+      "sha256": "c3bebf5b32af22145fb494a3b353eef5fd6942f13a3ac2fd4485c8b4ff13aff8",
+      "git_blob": "a0595f2302baccf8d00d73ec25ea70328863f418",
+      "provenance": [
+        "L-tfc-tf-000"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.Definitions",
+        "Mathlib.Analysis.MeanInequalities",
+        "Mathlib.MeasureTheory.Group.Integral",
+        "Mathlib.MeasureTheory.Group.Prod",
+        "Mathlib.MeasureTheory.Integral.Prod",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Conjectures.Tfc.Tf001": {
+      "path": "lean/Conjectures/Tfc/Tf001.lean",
+      "sha256": "72424aa218fa8c8fce29e620f2570d8149524ebc5df981f8a604ed64c82c690a",
+      "git_blob": "ebeb1f3227bcadf9f41ffbcb71466f5732018378",
+      "provenance": [
+        "L-tfc-tf-001"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.Tf001.OriginalGroundJump"
+      ]
+    },
+    "Conjectures.Tfc.Tf001.BoundaryVariation": {
+      "path": "lean/Conjectures/Tfc/Tf001/BoundaryVariation.lean",
+      "sha256": "10e3cc1ff8cf478f2230d78038ee523704c884b432bb6489d1dee1a4d053c307",
+      "git_blob": "25b6d2bdc8607a60882cce9d43154cad64e41b37",
+      "provenance": [
+        "L-tfc-tf-001"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000",
+        "Conjectures.Tfc.Tf001.GeneralRestorationVariation"
+      ]
+    },
+    "Conjectures.Tfc.Tf001.FinalRadialJump": {
+      "path": "lean/Conjectures/Tfc/Tf001/FinalRadialJump.lean",
+      "sha256": "1ad36fd07a142f47126d7f5c9b8ddf1975ed35dac3c1e82c381bc8c6ab3d32ed",
+      "git_blob": "0e7b5b9841ab989bcc9a958bd36e30698ad57a41",
+      "provenance": [
+        "L-tfc-tf-001"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000",
+        "Conjectures.Tfc.Tf001.GroundBoundary",
+        "Conjectures.Tfc.Tf001.GroundJump"
+      ]
+    },
+    "Conjectures.Tfc.Tf001.GeneralRestorationVariation": {
+      "path": "lean/Conjectures/Tfc/Tf001/GeneralRestorationVariation.lean",
+      "sha256": "c34f14073688b323dbb498d12480ecbe259f696941262f3e40829b10d7de5d71",
+      "git_blob": "908daf49cbccaf4808ed9788d0e41b7b9c87ec77",
+      "provenance": [
+        "L-tfc-tf-001"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000",
+        "Conjectures.Tfc.Tf001.RestorationDerivatives"
+      ]
+    },
+    "Conjectures.Tfc.Tf001.GroundBoundary": {
+      "path": "lean/Conjectures/Tfc/Tf001/GroundBoundary.lean",
+      "sha256": "82cd28e420430c84536ae5bb3344d7df40260ce4fb692d12787a7bfd41131cff",
+      "git_blob": "69fc719149cf07e31610c98bdd2f80668e869b79",
+      "provenance": [
+        "L-tfc-tf-001"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000",
+        "Conjectures.Tfc.Tf001.PotentialRegularity",
+        "Conjectures.Tfc.Tf001.ShellAverages",
+        "Mathlib.Analysis.SpecificLimits.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Continuity",
+        "Mathlib.Topology.MetricSpace.Pseudo.Lemmas",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Conjectures.Tfc.Tf001.GroundJump": {
+      "path": "lean/Conjectures/Tfc/Tf001/GroundJump.lean",
+      "sha256": "041d4c0907374e5bb8afd7758870768c290cae50ee4c9ffdd8964a11e292a1c8",
+      "git_blob": "20b8add79e39ce494a2a7c94dec5c672a526f531",
+      "provenance": [
+        "L-tfc-tf-001"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000",
+        "Conjectures.Tfc.Tf001.BoundaryVariation",
+        "Conjectures.Tfc.Tf001.InnerShell",
+        "Conjectures.Tfc.Tf001.OuterShell",
+        "Conjectures.Tfc.Tf001.ShellAverages"
+      ]
+    },
+    "Conjectures.Tfc.Tf001.InnerShell": {
+      "path": "lean/Conjectures/Tfc/Tf001/InnerShell.lean",
+      "sha256": "d784eecddd883d920cab7d3a8a564fc753d837eac088631dc4713d8abad5463a",
+      "git_blob": "a43455a8f02be51eb699e32e8c85927e98fb8e7a",
+      "provenance": [
+        "L-tfc-tf-001"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000",
+        "Conjectures.Tfc.Tf001.ShellInteraction"
+      ]
+    },
+    "Conjectures.Tfc.Tf001.OriginalGroundJump": {
+      "path": "lean/Conjectures/Tfc/Tf001/OriginalGroundJump.lean",
+      "sha256": "fc7c33f93e66445ba4c4c37c50503caf0b26735b1daa00c52c34ed748357bf99",
+      "git_blob": "9c87b6d741d8b2fc768f66a5fbee088afef35d90",
+      "provenance": [
+        "L-tfc-tf-001"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000",
+        "Conjectures.Tfc.Tf001.FinalRadialJump"
+      ]
+    },
+    "Conjectures.Tfc.Tf001.OuterShell": {
+      "path": "lean/Conjectures/Tfc/Tf001/OuterShell.lean",
+      "sha256": "21e00bbace40ded357c63050763c68ad4d0ee4932a93fc89835949ece4a98442",
+      "git_blob": "c01e6cc21cfd7179f917e62342824bdaac50b933",
+      "provenance": [
+        "L-tfc-tf-001"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000",
+        "Conjectures.Tfc.Tf001.ShellInteraction",
+        "Conjectures.Tfc.Tf001.SmallSetInteraction",
+        "Mathlib.MeasureTheory.Function.LpSeminorm.TriangleInequality"
+      ]
+    },
+    "Conjectures.Tfc.Tf001.PotentialRegularity": {
+      "path": "lean/Conjectures/Tfc/Tf001/PotentialRegularity.lean",
+      "sha256": "77b0be18d853ca3b74472ed6061f067a654320255e23b719d5ba516d060f5e2b",
+      "git_blob": "090cb83b83319006be14c25feed098855a10838f",
+      "provenance": [
+        "L-tfc-tf-001"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000",
+        "Conjectures.Tfc.Tf001.SmallSetInteraction",
+        "Mathlib.Analysis.Normed.Group.Bounded",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics",
+        "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Conjectures.Tfc.Tf001.RestorationDerivatives": {
+      "path": "lean/Conjectures/Tfc/Tf001/RestorationDerivatives.lean",
+      "sha256": "a46d04f8934d0616a4174a65a9fe0aebde89966b81fafc215b7ab42343ee8e7c",
+      "git_blob": "72c94de6d48cea4c8e56cab8cb4970a89d64e374",
+      "provenance": [
+        "L-tfc-tf-001"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000"
+      ]
+    },
+    "Conjectures.Tfc.Tf001.ShellAverages": {
+      "path": "lean/Conjectures/Tfc/Tf001/ShellAverages.lean",
+      "sha256": "ae1f46fc54300244a60fc17118f514d0e1f6b4d11c1aeffe1d60f5e7efdd3411",
+      "git_blob": "d1c2d6345bba451a9eb969e8956b5ce8a1964d4b",
+      "provenance": [
+        "L-tfc-tf-001"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+        "Mathlib.MeasureTheory.Measure.Real",
+        "Mathlib.MeasureTheory.Integral.Bochner.Set",
+        "Mathlib.MeasureTheory.Integral.IntegrableOn",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Continuity",
+        "Mathlib.MeasureTheory.Function.SpecialFunctions.Basic",
+        "Mathlib.Topology.UniformSpace.HeineCantor",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Conjectures.Tfc.Tf001.ShellInteraction": {
+      "path": "lean/Conjectures/Tfc/Tf001/ShellInteraction.lean",
+      "sha256": "da8a9d199720aa3ffe2d56cf08218abcd2f057e8617fb8b4d0861617bbb2af71",
+      "git_blob": "1deaa6e3e6441c0c426e4ea18d4dacfa6fc6e7da",
+      "provenance": [
+        "L-tfc-tf-001"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000",
+        "Mathlib.MeasureTheory.Integral.Bochner.Set"
+      ]
+    },
+    "Conjectures.Tfc.Tf001.SmallSetInteraction": {
+      "path": "lean/Conjectures/Tfc/Tf001/SmallSetInteraction.lean",
+      "sha256": "8d7092d7f229e47e8a97b590a18041f6babbee9e2d4ce81954e75f997e1f24bd",
+      "git_blob": "b55c7ee73869dfc0424c424df91e8a802bf0205d",
+      "provenance": [
+        "L-tfc-tf-001"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000",
+        "Mathlib.Analysis.Normed.Module.Ball.Pointwise",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Continuity",
+        "Mathlib.Analysis.Asymptotics.Lemmas",
+        "Mathlib.MeasureTheory.Integral.Prod",
+        "Mathlib.MeasureTheory.Integral.Bochner.Set",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Conjectures.Tfc.Tf004": {
+      "path": "lean/Conjectures/Tfc/Tf004.lean",
+      "sha256": "6f54b86a120ff8d8003974d28945a8cc82fd0e4b1716bec46b9a69fa4197a6a2",
+      "git_blob": "93c82f0b500ca54f2e0fa5c29ad9b23eea4e91a4",
+      "provenance": [
+        "L-tfc-tf-004"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.Tf004.AllGroundLargeQ"
+      ]
+    },
+    "Conjectures.Tfc.Tf004.AllGroundLargeQ": {
+      "path": "lean/Conjectures/Tfc/Tf004/AllGroundLargeQ.lean",
+      "sha256": "e057b17bb357f9584602670fff188c28be234d1d3bafb56880f2e8738818f71d",
+      "git_blob": "6c90e2b89760a225f3f3a51e750be7b7dad38de7",
+      "provenance": [
+        "L-tfc-tf-004"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000",
+        "Conjectures.Tfc.Tf004.LargeQUniqueness"
+      ]
+    },
+    "Conjectures.Tfc.Tf004.EndpointEquation": {
+      "path": "lean/Conjectures/Tfc/Tf004/EndpointEquation.lean",
+      "sha256": "dd15be72718402718c42642a9a8c2d005ab3ebd68f8acaa7cbc0b45be8c4cd3a",
+      "git_blob": "623f0395baa0bbe755af7419d20ccb8662505634",
+      "provenance": [
+        "L-tfc-tf-004"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf004.EndpointProfile",
+        "Mathlib.Analysis.Calculus.Deriv.MeanValue"
+      ]
+    },
+    "Conjectures.Tfc.Tf004.EndpointMoments": {
+      "path": "lean/Conjectures/Tfc/Tf004/EndpointMoments.lean",
+      "sha256": "d6d174fa60b3715567902ea367bbf09ae8e1744f555d02faac515ef32ded1a59",
+      "git_blob": "ce21af282ab7b4d052c9b01ffbc5dd8f2b1b04db",
+      "provenance": [
+        "L-tfc-tf-004"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Continuity",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Conjectures.Tfc.Tf004.EndpointProfile": {
+      "path": "lean/Conjectures/Tfc/Tf004/EndpointProfile.lean",
+      "sha256": "e4ae4263169bcdb9d9739f1885681f0dfcfa02042ae8ef5029eb10ed73832255",
+      "git_blob": "575c894a3371db6f9bba4853156e3bc8983006fa",
+      "provenance": [
+        "L-tfc-tf-004"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf001",
+        "Conjectures.Tfc.Tf004.EndpointMoments",
+        "Mathlib.Analysis.MeanInequalitiesPow",
+        "Mathlib.MeasureTheory.Function.LpSpace.Basic",
+        "Mathlib.MeasureTheory.Function.LpSeminorm.Indicator",
+        "Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm"
+      ]
+    },
+    "Conjectures.Tfc.Tf004.LargeQAveraging": {
+      "path": "lean/Conjectures/Tfc/Tf004/LargeQAveraging.lean",
+      "sha256": "532dabcb29e73c1fe6ea4e2ec21a30d7841c17b8d9536b0282f4143f8ee68ac6",
+      "git_blob": "4e0a3d7e0a3d6a6efe29b9adebf0f9ae786cba42",
+      "provenance": [
+        "L-tfc-tf-004"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf004.LargeQKernel",
+        "Mathlib.MeasureTheory.Measure.OpenPos",
+        "Mathlib.Analysis.Normed.Module.RCLike.Real",
+        "Mathlib.Topology.Separation.Hausdorff"
+      ]
+    },
+    "Conjectures.Tfc.Tf004.LargeQGrowth": {
+      "path": "lean/Conjectures/Tfc/Tf004/LargeQGrowth.lean",
+      "sha256": "ed35a26f99882cf26ceee0b2a62ef7d0225450e6cb7593cd816d2e159db79d77",
+      "git_blob": "c435de344db1452940378f660c44ce223026571a",
+      "provenance": [
+        "L-tfc-tf-004"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf004.EndpointEquation",
+        "Mathlib.Analysis.SpecialFunctions.Log.Deriv"
+      ]
+    },
+    "Conjectures.Tfc.Tf004.LargeQKernel": {
+      "path": "lean/Conjectures/Tfc/Tf004/LargeQKernel.lean",
+      "sha256": "23e95e8937a0fa0d7742dbf7442c89364a2fa403e083e882c2845f137930d53a",
+      "git_blob": "0f44034c0ef0c45db8959ffdf941850d254d59dd",
+      "provenance": [
+        "L-tfc-tf-004"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf001",
+        "Conjectures.Tfc.Tf004.EndpointEquation",
+        "Mathlib.MeasureTheory.Integral.Bochner.Set",
+        "Mathlib.Topology.Order.Compact"
+      ]
+    },
+    "Conjectures.Tfc.Tf004.LargeQProfile": {
+      "path": "lean/Conjectures/Tfc/Tf004/LargeQProfile.lean",
+      "sha256": "37579dea01634cc335ba78f675a32b9cbc5f747fb227e3eb6ed15cd178b800e7",
+      "git_blob": "53768bc8e1505d5ffee48489f4e2650fa60396bc",
+      "provenance": [
+        "L-tfc-tf-004"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf004.LargeQKernel",
+        "Conjectures.Tfc.Tf004.OriginalRepresentatives"
+      ]
+    },
+    "Conjectures.Tfc.Tf004.LargeQUniqueness": {
+      "path": "lean/Conjectures/Tfc/Tf004/LargeQUniqueness.lean",
+      "sha256": "e0e1e9ed3353a949cfcaeaadaaebf24befeef5931af75e7d839a0e1fbda63438",
+      "git_blob": "8bbaee3d3e5f18bf734a87157fdea57435b2b4db",
+      "provenance": [
+        "L-tfc-tf-004"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf004.LargeQGrowth",
+        "Conjectures.Tfc.Tf004.LargeQProfile",
+        "Conjectures.Tfc.Tf004.LargeQAveraging"
+      ]
+    },
+    "Conjectures.Tfc.Tf004.OriginalInverse": {
+      "path": "lean/Conjectures/Tfc/Tf004/OriginalInverse.lean",
+      "sha256": "86dc1043f56ea4059c4b174f5b2d734401d8fef48ddbbc442eace6019b1db31d",
+      "git_blob": "9ebe3013b3e8b3a1dc3fc2c98104f13348e736e5",
+      "provenance": [
+        "L-tfc-tf-004"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf004.OriginalSupport",
+        "Conjectures.Tfc.Tf004.EndpointEquation",
+        "Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff",
+        "Mathlib.Analysis.Calculus.InverseFunctionTheorem.Deriv",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics",
+        "Mathlib.Topology.Order.IntermediateValue",
+        "Mathlib.Topology.Order.MonotoneContinuity",
+        "Mathlib.Order.Hom.Set"
+      ]
+    },
+    "Conjectures.Tfc.Tf004.OriginalRepresentatives": {
+      "path": "lean/Conjectures/Tfc/Tf004/OriginalRepresentatives.lean",
+      "sha256": "21566ffee3d357df6210842c7893f062672ad68c7af51074267dc06ab3104ffa",
+      "git_blob": "9b057a59f87ba5b48b4202954462e20bbb4f815f",
+      "provenance": [
+        "L-tfc-tf-004"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf004.OriginalInverse",
+        "Mathlib.MeasureTheory.Measure.OpenPos",
+        "Mathlib.Topology.Algebra.Indicator",
+        "Mathlib.Analysis.Normed.Module.RCLike.Real"
+      ]
+    },
+    "Conjectures.Tfc.Tf004.OriginalSupport": {
+      "path": "lean/Conjectures/Tfc/Tf004/OriginalSupport.lean",
+      "sha256": "9abfb4eddfc56fcef6318d7ea14bae53aa8e8e00c26787da97f4220e4b4d20e5",
+      "git_blob": "6da7324c115e0044194a7e6ea5e44e99bc3e9e35",
+      "provenance": [
+        "L-tfc-tf-004"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf001",
+        "Conjectures.Tfc.Tf004.SolutionPotential",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Conjectures.Tfc.Tf004.SolutionPotential": {
+      "path": "lean/Conjectures/Tfc/Tf004/SolutionPotential.lean",
+      "sha256": "9ea942fb65eab9f6cf49b29f3a47dd9b3a1f1e7f1043c31466e13eafe99c6a23",
+      "git_blob": "3b95a221ba5dd3c114a0e177f832443c2903c81a",
+      "provenance": [
+        "L-tfc-tf-004"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf001",
+        "Conjectures.Tfc.Tf004.SolutionRegularityLower",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Conjectures.Tfc.Tf004.SolutionRegularity": {
+      "path": "lean/Conjectures/Tfc/Tf004/SolutionRegularity.lean",
+      "sha256": "bc82e3b5746660024035f1ebaf9df7a48594659472abb36a12ca11d60ca97993",
+      "git_blob": "de451c6ec30d2caa7b58b04360f77f0d8fec0278",
+      "provenance": [
+        "L-tfc-tf-004"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000",
+        "Conjectures.Tfc.Tf004.SolutionRegularityYoung",
+        "Mathlib.MeasureTheory.Function.LpSeminorm.Indicator",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Conjectures.Tfc.Tf004.SolutionRegularityLower": {
+      "path": "lean/Conjectures/Tfc/Tf004/SolutionRegularityLower.lean",
+      "sha256": "ca765e148695aa3bf65e45e68003c9ca3d39c2a32643dac5b9b11536f0e527bf",
+      "git_blob": "f9ef5da03ede2ebc3c2b343331f022f66b363ffb",
+      "provenance": [
+        "L-tfc-tf-004"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf004.SolutionRegularity",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Conjectures.Tfc.Tf004.SolutionRegularityYoung": {
+      "path": "lean/Conjectures/Tfc/Tf004/SolutionRegularityYoung.lean",
+      "sha256": "e91bbac865c22f18afc53243c36977e5af056963dc9aeb078b8ec1f3ff7eaf6d",
+      "git_blob": "3d1594040546978196e68c200155a37a91797452",
+      "provenance": [
+        "L-tfc-tf-004"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000",
+        "Mathlib.Analysis.MeanInequalities",
+        "Mathlib.MeasureTheory.Group.Integral",
+        "Mathlib.MeasureTheory.Group.Prod",
+        "Mathlib.MeasureTheory.Integral.Prod",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Conjectures.Tfc.Tf011SmoothTests": {
+      "path": "lean/Conjectures/Tfc/Tf011SmoothTests.lean",
+      "sha256": "f5c7c4b52d6febf0c1804751e4dfc0516487decf0765d32e3ea1f45e36d6594f",
+      "git_blob": "0371e15a6af3665e7f0e25e1bda0d0b0fa4d7b14",
+      "provenance": [
+        "L-tfc-tf-011-smooth-tests"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.Tf079Part01",
+        "Conjectures.Tfc.Tf046SmoothTests",
+        "Conjectures.Tfc.Tf015",
+        "Conjectures.Tfc.SharedTwoMomentCrossing"
+      ]
+    },
+    "Conjectures.Tfc.Tf012": {
+      "path": "lean/Conjectures/Tfc/Tf012.lean",
+      "sha256": "2e7d9de8e5bac17b2308b2da7ebc9a4d0012da2020448dd11610d993073e4e6c",
+      "git_blob": "549110628b8a32960bd22170ced6ef23744331f3",
+      "provenance": [
+        "L-tfc-tf-012"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.Tf011SmoothTests",
+        "Conjectures.Tfc.Tf023"
+      ]
+    },
+    "Conjectures.Tfc.Tf015": {
+      "path": "lean/Conjectures/Tfc/Tf015.lean",
+      "sha256": "5faeccfdc92fc8c47a54dee3df2fe08bdd5d5c7a5319c9bcfdffafbdd3c2ec70",
+      "git_blob": "bffc8e44bb6d066d20de93e9e52936b23c90416b",
+      "provenance": [
+        "L-tfc-tf-015"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf015.Sliding"
+      ]
+    },
+    "Conjectures.Tfc.Tf015.AngularProfiles": {
+      "path": "lean/Conjectures/Tfc/Tf015/AngularProfiles.lean",
+      "sha256": "d18b49b31a7e3e0828c8e3b507a36d4d30c08f337c08e526c92dab492e3c7331",
+      "git_blob": "4bde7dfd5db483c34ca163fcc56d2e8f08d26fcd",
+      "provenance": [
+        "L-tfc-tf-015"
+      ],
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "Conjectures.Tfc.Tf015.FarRows": {
+      "path": "lean/Conjectures/Tfc/Tf015/FarRows.lean",
+      "sha256": "54901bc7ccd2dae21122a1c6c39ee4ccd1709c12390ef2fd8cc7fc476bd08f00",
+      "git_blob": "00a83e9a50b95bbadde690d23fa0ef0d2fe15713",
+      "provenance": [
+        "L-tfc-tf-015"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf015.ScaledRows"
+      ]
+    },
+    "Conjectures.Tfc.Tf015.OrderedProfiles": {
+      "path": "lean/Conjectures/Tfc/Tf015/OrderedProfiles.lean",
+      "sha256": "05127157a200cc0b58fbb43e22d1f593aeff4553aab4530ee0d97261169789f2",
+      "git_blob": "f1a1c49d62f6dad621de9cb72fba5acaff82ff81",
+      "provenance": [
+        "L-tfc-tf-015"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.Tf001",
+        "Conjectures.Tfc.Tf039.P2MassPotentialOrder"
+      ]
+    },
+    "Conjectures.Tfc.Tf015.ScaledRows": {
+      "path": "lean/Conjectures/Tfc/Tf015/ScaledRows.lean",
+      "sha256": "1349cac101c84e13dd127727d5017d7cb27c792549fa052bf2106fb77f34f21d",
+      "git_blob": "950e9569f5b02b0d058d2e5a55021a7c3f116b6b",
+      "provenance": [
+        "L-tfc-tf-015"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf015.OrderedProfiles",
+        "Conjectures.Tfc.Tf015.AngularProfiles"
+      ]
+    },
+    "Conjectures.Tfc.Tf015.Sliding": {
+      "path": "lean/Conjectures/Tfc/Tf015/Sliding.lean",
+      "sha256": "639468831ef678951bbf434bbe4da47e11238b88b1197ca1fc12c8b1ad1ddb51",
+      "git_blob": "8dbb5ed22b70c6b3ea78b4cbccd6cd782118f1ab",
+      "provenance": [
+        "L-tfc-tf-015"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf015.FarRows"
+      ]
+    },
+    "Conjectures.Tfc.Tf017": {
+      "path": "lean/Conjectures/Tfc/Tf017.lean",
+      "sha256": "dfff989004ca69a709bf89c3260acbdfaaf296c1488771702ac9883c51271d3a",
+      "git_blob": "747da84bed1e921b8bef4a70f2566beb1a3c6d40",
+      "provenance": [
+        "L-tfc-tf-017"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.Tf012"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part02": {
+      "path": "lean/Conjectures/Tfc/Tf022Part02.lean",
+      "sha256": "d6386f4fff1686ef281cd6b165e8eebed683dca1f5245986db6c3602fafc5888",
+      "git_blob": "9863d626a06cff25518a9b7cdf98059a6988ed3e",
+      "provenance": [
+        "L-tfc-tf-022-02"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.Tf022Part02.Tf022Part01Group3"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part02.Tf000Group1": {
+      "path": "lean/Conjectures/Tfc/Tf022Part02/Tf000Group1.lean",
+      "sha256": "7f8e3ecb0cb33d9c9be78c74e85bb54567470c26b5cfbea4f953b14735b85ac0",
+      "git_blob": "8861d506124429e74daed3fd5165da68a6af4cf7",
+      "provenance": [
+        "L-tfc-tf-022-02"
+      ],
+      "imports": [
+        "Mathlib",
+        "Mathlib.Analysis.MeanInequalities",
+        "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+        "Mathlib.Analysis.SpecialFunctions.ImproperIntegrals",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Integral",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+        "Mathlib.MeasureTheory.Function.L1Space.Integrable",
+        "Mathlib.MeasureTheory.Function.LpSeminorm.Basic",
+        "Mathlib.MeasureTheory.Function.LpSeminorm.Indicator",
+        "Mathlib.MeasureTheory.Function.LpSpace.Basic",
+        "Mathlib.MeasureTheory.Group.Integral",
+        "Mathlib.MeasureTheory.Group.Prod",
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "Mathlib.MeasureTheory.Integral.Prod",
+        "Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace",
+        "Mathlib.MeasureTheory.Measure.Haar.NormedSpace",
+        "Mathlib.MeasureTheory.Measure.Prod",
+        "Mathlib.Tactic",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part02.Tf000Group2": {
+      "path": "lean/Conjectures/Tfc/Tf022Part02/Tf000Group2.lean",
+      "sha256": "ec30170671b31f904889151f4ace6a6462c656874552d97c6a2efd6eb66e3114",
+      "git_blob": "963de7d026d17b449721388bacb4e3ea09a4fca3",
+      "provenance": [
+        "L-tfc-tf-022-02"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf022Part02.Tf000Group1",
+        "Mathlib.Analysis.InnerProductSpace.PiL2",
+        "Mathlib.Analysis.InnerProductSpace.Projection.Reflection",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+        "Mathlib.Analysis.SpecificLimits.Basic",
+        "Mathlib.Dynamics.Ergodic.MeasurePreserving",
+        "Mathlib.MeasureTheory.Covering.BesicovitchVectorSpace",
+        "Mathlib.MeasureTheory.Covering.Differentiation",
+        "Mathlib.MeasureTheory.Function.LpSeminorm.TriangleInequality",
+        "Mathlib.MeasureTheory.Group.MeasurableEquiv",
+        "Mathlib.MeasureTheory.Group.Measure",
+        "Mathlib.MeasureTheory.Integral.Average",
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "Mathlib.MeasureTheory.Integral.Bochner.Set",
+        "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+        "Mathlib.MeasureTheory.Measure.Prod",
+        "Mathlib.Order.Filter.AtTopBot.Archimedean",
+        "Mathlib.Order.Filter.AtTopBot.Field",
+        "Mathlib.Tactic",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Topology.Order.IntermediateValue",
+        "Mathlib.Topology.Order.LiminfLimsup"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part02.Tf000Group3": {
+      "path": "lean/Conjectures/Tfc/Tf022Part02/Tf000Group3.lean",
+      "sha256": "089b190769b56c2cfae6e8da282a335f40e5ab6e787a744f7fc219d462900d9b",
+      "git_blob": "53393698e0562a69126fc28dffa953df794f666b",
+      "provenance": [
+        "L-tfc-tf-022-02"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf022Part02.Tf000Group1",
+        "Conjectures.Tfc.Tf022Part02.Tf000Group2",
+        "Mathlib.Analysis.Normed.Module.RCLike.Real",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Continuity",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Deriv",
+        "Mathlib.Analysis.SpecialFunctions.Sqrt",
+        "Mathlib.MeasureTheory.Function.SpecialFunctions.Basic",
+        "Mathlib.MeasureTheory.Group.Integral",
+        "Mathlib.MeasureTheory.Group.Measure",
+        "Mathlib.MeasureTheory.Integral.Bochner.Set",
+        "Mathlib.MeasureTheory.Integral.IntegrableOn",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+        "Mathlib.MeasureTheory.Measure.Real",
+        "Mathlib.Probability.IdentDistrib",
+        "Mathlib.Tactic",
+        "Mathlib.Topology.Order.LeftRightLim",
+        "Mathlib.Topology.UniformSpace.HeineCantor"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part02.Tf001Group1": {
+      "path": "lean/Conjectures/Tfc/Tf022Part02/Tf001Group1.lean",
+      "sha256": "e255505bccb3332ef37b29048355597faddf856a5078b24ea8d718ddcf651dc8",
+      "git_blob": "144aeefb7568b097086df1c50e42cba3d2fea96d",
+      "provenance": [
+        "L-tfc-tf-022-02"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf022Part02.Tf000Group3",
+        "Mathlib.Analysis.Asymptotics.Lemmas",
+        "Mathlib.Analysis.Normed.Group.Bounded",
+        "Mathlib.Analysis.Normed.Module.Ball.Pointwise",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Continuity",
+        "Mathlib.Analysis.SpecificLimits.Basic",
+        "Mathlib.MeasureTheory.Function.SpecialFunctions.Basic",
+        "Mathlib.MeasureTheory.Integral.Bochner.Set",
+        "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+        "Mathlib.MeasureTheory.Integral.IntegrableOn",
+        "Mathlib.MeasureTheory.Integral.Prod",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+        "Mathlib.MeasureTheory.Measure.Real",
+        "Mathlib.Tactic",
+        "Mathlib.Topology.MetricSpace.Pseudo.Lemmas",
+        "Mathlib.Topology.UniformSpace.HeineCantor"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part02.Tf001Group2": {
+      "path": "lean/Conjectures/Tfc/Tf022Part02/Tf001Group2.lean",
+      "sha256": "9429135f9464855a7adb378f335d7376290222221f464e5a944bfb083cd22578",
+      "git_blob": "529be329cf6c593d4c07becc8037985eb5806aba",
+      "provenance": [
+        "L-tfc-tf-022-02"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf022Part02.Tf000Group3",
+        "Conjectures.Tfc.Tf022Part02.Tf001Group1",
+        "Mathlib.MeasureTheory.Function.LpSeminorm.TriangleInequality",
+        "Mathlib.MeasureTheory.Integral.Bochner.Set"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part02.Tf004Group1": {
+      "path": "lean/Conjectures/Tfc/Tf022Part02/Tf004Group1.lean",
+      "sha256": "6418ce6e588e01e1b1343114d8148ee6c6785243501d169375843ce22daf788f",
+      "git_blob": "574a453d06d4e9262d696b25cc55631bedef8762",
+      "provenance": [
+        "L-tfc-tf-022-02"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf022Part02.Tf000Group3",
+        "Mathlib.Analysis.MeanInequalities",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+        "Mathlib.MeasureTheory.Function.LpSeminorm.Indicator",
+        "Mathlib.MeasureTheory.Group.Integral",
+        "Mathlib.MeasureTheory.Group.Prod",
+        "Mathlib.MeasureTheory.Integral.Prod",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part02.Tf022Part01Group1": {
+      "path": "lean/Conjectures/Tfc/Tf022Part02/Tf022Part01Group1.lean",
+      "sha256": "ecf15054bddce8b003738fdc9c234b942f166c872bd720461d033d3550334e6b",
+      "git_blob": "261410cf127f5039425b811dfbd5236f3685e9f5",
+      "provenance": [
+        "L-tfc-tf-022-02"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf022Part02.Tf000Group1",
+        "Conjectures.Tfc.Tf022Part02.Tf000Group3",
+        "Conjectures.Tfc.Tf022Part02.Tf001Group1",
+        "Conjectures.Tfc.Tf022Part02.Tf001Group2",
+        "Conjectures.Tfc.Tf022Part02.Tf004Group1",
+        "Conjectures.Tfc.Tf022Part02.Tf039Group1",
+        "Mathlib",
+        "Mathlib.Analysis.Normed.Module.RCLike.Real",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Continuity",
+        "Mathlib.MeasureTheory.Function.Holder",
+        "Mathlib.MeasureTheory.Function.LpSpace.ContinuousCompMeasurePreserving",
+        "Mathlib.Topology.MetricSpace.Equicontinuity",
+        "Mathlib.Topology.UniformSpace.Ascoli",
+        "Mathlib.Topology.UniformSpace.CompactConvergence"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part02.Tf022Part01Group2": {
+      "path": "lean/Conjectures/Tfc/Tf022Part02/Tf022Part01Group2.lean",
+      "sha256": "3a93e9f66038346d9a6abcedfc05eba85f0d70067be3b4ae947e82f05ff51e80",
+      "git_blob": "70fcf755d300e7968973355f07fbcb1058229853",
+      "provenance": [
+        "L-tfc-tf-022-02"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf022Part02.Tf000Group1",
+        "Conjectures.Tfc.Tf022Part02.Tf022Part01Group1",
+        "Conjectures.Tfc.Tf022Part02.Tf039Group1",
+        "Conjectures.Tfc.Tf022Part02.Tf039Group5",
+        "Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional",
+        "Mathlib.Analysis.MeanInequalitiesPow",
+        "Mathlib.Analysis.SpecialFunctions.ExpDeriv",
+        "Mathlib.Geometry.Euclidean.Inversion.Calculus",
+        "Mathlib.MeasureTheory.Function.Jacobian",
+        "Mathlib.MeasureTheory.Integral.DominatedConvergence"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part02.Tf022Part01Group3": {
+      "path": "lean/Conjectures/Tfc/Tf022Part02/Tf022Part01Group3.lean",
+      "sha256": "d1f4d93cb121fb997791751f35dcbce6575e0e13e10ebed0edf4799993664dd5",
+      "git_blob": "7354e8c7307cfbcff2c2c5952d7636ccc12a7305",
+      "provenance": [
+        "L-tfc-tf-022-02"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf022Part02.Tf000Group1",
+        "Conjectures.Tfc.Tf022Part02.Tf000Group2",
+        "Conjectures.Tfc.Tf022Part02.Tf022Part01Group1",
+        "Conjectures.Tfc.Tf022Part02.Tf022Part01Group2",
+        "Mathlib.MeasureTheory.Constructions.HaarToSphere",
+        "Mathlib.MeasureTheory.Function.JacobianOneDim",
+        "Mathlib.MeasureTheory.Integral.IntegralEqImproper",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls",
+        "Mathlib.Order.Filter.AtTopBot.Basic",
+        "Mathlib.Probability.Distributions.Beta",
+        "Mathlib.Topology.UniformSpace.LocallyUniformConvergence"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part02.Tf039Group1": {
+      "path": "lean/Conjectures/Tfc/Tf022Part02/Tf039Group1.lean",
+      "sha256": "92d1f20801246fe7e8e9347776246bfc84ae32230c18970fba034078b223db59",
+      "git_blob": "7f09ef9fd0ffd0706dacbe8fb87dd5219463df3f",
+      "provenance": [
+        "L-tfc-tf-022-02"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf022Part02.Tf000Group1",
+        "Conjectures.Tfc.Tf022Part02.Tf000Group3",
+        "Mathlib.Analysis.Calculus.Deriv.Slope",
+        "Mathlib.Analysis.Convex.SpecificFunctions.Basic",
+        "Mathlib.Analysis.MeanInequalities",
+        "Mathlib.Analysis.SpecialFunctions.Gamma.Deriv",
+        "Mathlib.Analysis.SpecialFunctions.Integrals.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Deriv",
+        "Mathlib.MeasureTheory.Constructions.HaarToSphere",
+        "Mathlib.MeasureTheory.Group.Prod",
+        "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+        "Mathlib.MeasureTheory.Integral.MeanInequalities",
+        "Mathlib.MeasureTheory.Integral.Prod",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part02.Tf039Group2": {
+      "path": "lean/Conjectures/Tfc/Tf022Part02/Tf039Group2.lean",
+      "sha256": "876b1c648cb24109a2858628f5844166d36b24fe34176ddabc2be833a912bffb",
+      "git_blob": "30bcb6db1fdb852b0cea864f8cea6346222e8cf2",
+      "provenance": [
+        "L-tfc-tf-022-02"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf022Part02.Tf000Group1",
+        "Conjectures.Tfc.Tf022Part02.Tf000Group3",
+        "Conjectures.Tfc.Tf022Part02.Tf004Group1",
+        "Conjectures.Tfc.Tf022Part02.Tf039Group1",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics",
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "Mathlib.MeasureTheory.Integral.Bochner.Set",
+        "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+        "Mathlib.Order.ConditionallyCompleteLattice.Basic",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Topology.Order.Basic",
+        "Mathlib.Topology.Order.Compact"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part02.Tf039Group3": {
+      "path": "lean/Conjectures/Tfc/Tf022Part02/Tf039Group3.lean",
+      "sha256": "610801d4aaf1e63caadde97fb66c5f430b8b562ed43e4eae487ca0e72f737898",
+      "git_blob": "4f7a554964cac7629306ed70e600ea051f56b3c6",
+      "provenance": [
+        "L-tfc-tf-022-02"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf022Part02.Tf000Group1",
+        "Conjectures.Tfc.Tf022Part02.Tf039Group1",
+        "Conjectures.Tfc.Tf022Part02.Tf039Group2",
+        "Mathlib.Algebra.Order.Ring.Abs",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Continuity",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Deriv",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Integral",
+        "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+        "Mathlib.MeasureTheory.Integral.Lebesgue.Add",
+        "Mathlib.MeasureTheory.Integral.Prod",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+        "Mathlib.Tactic",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Topology.Instances.ENNReal.Lemmas",
+        "Mathlib.Topology.Order.LiminfLimsup"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part02.Tf039Group4": {
+      "path": "lean/Conjectures/Tfc/Tf022Part02/Tf039Group4.lean",
+      "sha256": "891476410b19a9b154e37930bddda577c912dfbd35d74ce6b9721177c75cf095",
+      "git_blob": "1a609cf7908fbaf7e0823975479f470fbc1b3e87",
+      "provenance": [
+        "L-tfc-tf-022-02"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf022Part02.Tf001Group1",
+        "Conjectures.Tfc.Tf022Part02.Tf039Group1",
+        "Conjectures.Tfc.Tf022Part02.Tf039Group3",
+        "Mathlib.Analysis.Calculus.Deriv.Abs",
+        "Mathlib.Analysis.Calculus.Deriv.Pow",
+        "Mathlib.Analysis.Calculus.Deriv.Slope",
+        "Mathlib.Analysis.InnerProductSpace.Projection.Reflection",
+        "Mathlib.Analysis.Real.Sqrt",
+        "Mathlib.Analysis.SpecialFunctions.Integrals.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Deriv",
+        "Mathlib.MeasureTheory.Constructions.HaarToSphere",
+        "Mathlib.MeasureTheory.Function.LocallyIntegrable",
+        "Mathlib.MeasureTheory.Group.Integral",
+        "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+        "Mathlib.MeasureTheory.Integral.Prod",
+        "Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls",
+        "Mathlib.Tactic",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Topology.Homeomorph.Lemmas"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part02.Tf039Group5": {
+      "path": "lean/Conjectures/Tfc/Tf022Part02/Tf039Group5.lean",
+      "sha256": "5fa931e891ff354487a0416bed56009f10eee5bb2f164ad71ca2b32e34bb6334",
+      "git_blob": "edcd2cfecb3e79154318d0e182ae584fea88885b",
+      "provenance": [
+        "L-tfc-tf-022-02"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf022Part02.Tf000Group3",
+        "Conjectures.Tfc.Tf022Part02.Tf039Group1",
+        "Conjectures.Tfc.Tf022Part02.Tf039Group3",
+        "Conjectures.Tfc.Tf022Part02.Tf039Group4",
+        "Mathlib.Analysis.Real.Sqrt",
+        "Mathlib.Analysis.SpecificLimits.Basic",
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "Mathlib.MeasureTheory.Integral.Bochner.Set",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+        "Mathlib.Order.ConditionallyCompleteLattice.Basic",
+        "Mathlib.Tactic.Choose",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.Push"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part03": {
+      "path": "lean/Conjectures/Tfc/Tf022Part03.lean",
+      "sha256": "09e9b4497b9656e822a696e84ec3bf82a2b23434889c3f3ab84ab644e1f5fec8",
+      "git_blob": "d9e85667b4b031cdd1e240ba3bd7e75b972fb000",
+      "provenance": [
+        "L-tfc-tf-022-03"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.Tf022Part02"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part04": {
+      "path": "lean/Conjectures/Tfc/Tf022Part04.lean",
+      "sha256": "7f72ff19e4cb5c234fa88ab6b53fb5e6f2f01c39db5ea2115e96bdb3fee83f4d",
+      "git_blob": "2f56890df9bdf3af1e2c9e270a4fd6cac74a43fc",
+      "provenance": [
+        "L-tfc-tf-022-04"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.Tf022Part03"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part05": {
+      "path": "lean/Conjectures/Tfc/Tf022Part05.lean",
+      "sha256": "cfe07d825e4e77a5407194a57af2d0388f8c22ec6f36aae187653de969214c98",
+      "git_blob": "b04320cdddb43c2aecd722ee13d28358d3280b2a",
+      "provenance": [
+        "L-tfc-tf-022-05"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.Tf022Part05.ProfileDecay"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part05.ProfileDecay": {
+      "path": "lean/Conjectures/Tfc/Tf022Part05/ProfileDecay.lean",
+      "sha256": "6e37da1394408cdf799d2ac4649f51cbe733ccea04c274b9de90f285728c76df",
+      "git_blob": "1dc3cfda11a40bf2d7b17b80cff877a9d61c6d5e",
+      "provenance": [
+        "L-tfc-tf-022-05"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.Tf022Part05.Tf022Part01Group3"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part05.Tf000Group1": {
+      "path": "lean/Conjectures/Tfc/Tf022Part05/Tf000Group1.lean",
+      "sha256": "a18ab46473625151d0e6684fc0b7a61bddce00d1b1dc147f6335242e737ac747",
+      "git_blob": "fdb00c172c88dcd43441f0943913bc612b82cc9c",
+      "provenance": [
+        "L-tfc-tf-022-05"
+      ],
+      "imports": [
+        "Mathlib",
+        "Mathlib.Analysis.MeanInequalities",
+        "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+        "Mathlib.Analysis.SpecialFunctions.ImproperIntegrals",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Integral",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+        "Mathlib.MeasureTheory.Function.L1Space.Integrable",
+        "Mathlib.MeasureTheory.Function.LpSeminorm.Basic",
+        "Mathlib.MeasureTheory.Function.LpSeminorm.Indicator",
+        "Mathlib.MeasureTheory.Function.LpSpace.Basic",
+        "Mathlib.MeasureTheory.Group.Integral",
+        "Mathlib.MeasureTheory.Group.Prod",
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "Mathlib.MeasureTheory.Integral.Prod",
+        "Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace",
+        "Mathlib.MeasureTheory.Measure.Haar.NormedSpace",
+        "Mathlib.MeasureTheory.Measure.Prod",
+        "Mathlib.Tactic",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part05.Tf000Group2": {
+      "path": "lean/Conjectures/Tfc/Tf022Part05/Tf000Group2.lean",
+      "sha256": "07b12a5e8174da6ce6a319f79991e40ac0b8bd7fc008b25ba9a5eaa04738aa1a",
+      "git_blob": "e262912cccee408acbd23081d6c95dca70b21e0a",
+      "provenance": [
+        "L-tfc-tf-022-05"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf022Part05.Tf000Group1",
+        "Mathlib.Analysis.InnerProductSpace.PiL2",
+        "Mathlib.Analysis.InnerProductSpace.Projection.Reflection",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+        "Mathlib.Analysis.SpecificLimits.Basic",
+        "Mathlib.Dynamics.Ergodic.MeasurePreserving",
+        "Mathlib.MeasureTheory.Covering.BesicovitchVectorSpace",
+        "Mathlib.MeasureTheory.Covering.Differentiation",
+        "Mathlib.MeasureTheory.Function.LpSeminorm.TriangleInequality",
+        "Mathlib.MeasureTheory.Group.MeasurableEquiv",
+        "Mathlib.MeasureTheory.Group.Measure",
+        "Mathlib.MeasureTheory.Integral.Average",
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "Mathlib.MeasureTheory.Integral.Bochner.Set",
+        "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+        "Mathlib.MeasureTheory.Measure.Prod",
+        "Mathlib.Order.Filter.AtTopBot.Archimedean",
+        "Mathlib.Order.Filter.AtTopBot.Field",
+        "Mathlib.Tactic",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Topology.Order.IntermediateValue",
+        "Mathlib.Topology.Order.LiminfLimsup"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part05.Tf000Group3": {
+      "path": "lean/Conjectures/Tfc/Tf022Part05/Tf000Group3.lean",
+      "sha256": "9092b2adea16aa3ce636a26afc24bdd322f4c8ea0c8700e7b4b7d0000841acf8",
+      "git_blob": "d7feac6daf6d6c6dd7e611431908316b65668a09",
+      "provenance": [
+        "L-tfc-tf-022-05"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf022Part05.Tf000Group1",
+        "Conjectures.Tfc.Tf022Part05.Tf000Group2",
+        "Mathlib.Analysis.Normed.Module.RCLike.Real",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Continuity",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Deriv",
+        "Mathlib.Analysis.SpecialFunctions.Sqrt",
+        "Mathlib.MeasureTheory.Function.SpecialFunctions.Basic",
+        "Mathlib.MeasureTheory.Group.Integral",
+        "Mathlib.MeasureTheory.Group.Measure",
+        "Mathlib.MeasureTheory.Integral.Bochner.Set",
+        "Mathlib.MeasureTheory.Integral.IntegrableOn",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+        "Mathlib.MeasureTheory.Measure.Real",
+        "Mathlib.Probability.IdentDistrib",
+        "Mathlib.Tactic",
+        "Mathlib.Topology.Order.LeftRightLim",
+        "Mathlib.Topology.UniformSpace.HeineCantor"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part05.Tf001Group1": {
+      "path": "lean/Conjectures/Tfc/Tf022Part05/Tf001Group1.lean",
+      "sha256": "d096ac5e23cb4f1afd0c158114d2d16629a8c73cb40a1c202050564fca339c81",
+      "git_blob": "cc39c8eeb58add728565e47c91c3713478be7d4c",
+      "provenance": [
+        "L-tfc-tf-022-05"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf022Part05.Tf000Group3",
+        "Mathlib.Analysis.Asymptotics.Lemmas",
+        "Mathlib.Analysis.Normed.Group.Bounded",
+        "Mathlib.Analysis.Normed.Module.Ball.Pointwise",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Continuity",
+        "Mathlib.Analysis.SpecificLimits.Basic",
+        "Mathlib.MeasureTheory.Function.SpecialFunctions.Basic",
+        "Mathlib.MeasureTheory.Integral.Bochner.Set",
+        "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+        "Mathlib.MeasureTheory.Integral.IntegrableOn",
+        "Mathlib.MeasureTheory.Integral.Prod",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+        "Mathlib.MeasureTheory.Measure.Real",
+        "Mathlib.Tactic",
+        "Mathlib.Topology.MetricSpace.Pseudo.Lemmas",
+        "Mathlib.Topology.UniformSpace.HeineCantor"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part05.Tf001Group2": {
+      "path": "lean/Conjectures/Tfc/Tf022Part05/Tf001Group2.lean",
+      "sha256": "f41bf23c17d90c3f7de0c7b3c9b774fb81145884dd7445a9df8820b178de94ca",
+      "git_blob": "64187442559dbb9205ebee02849df4b2285228d6",
+      "provenance": [
+        "L-tfc-tf-022-05"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf022Part05.Tf000Group3",
+        "Conjectures.Tfc.Tf022Part05.Tf001Group1",
+        "Mathlib.MeasureTheory.Function.LpSeminorm.TriangleInequality",
+        "Mathlib.MeasureTheory.Integral.Bochner.Set"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part05.Tf004Group1": {
+      "path": "lean/Conjectures/Tfc/Tf022Part05/Tf004Group1.lean",
+      "sha256": "d70302b4670b7a4d6baa1e696c9c8bc6f08fdbfb637b9abb225c55eb575a3098",
+      "git_blob": "9b1efee1266f59103fc247a5cb22069819e35db6",
+      "provenance": [
+        "L-tfc-tf-022-05"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf022Part05.Tf000Group3",
+        "Mathlib.Analysis.MeanInequalities",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+        "Mathlib.MeasureTheory.Function.LpSeminorm.Indicator",
+        "Mathlib.MeasureTheory.Group.Integral",
+        "Mathlib.MeasureTheory.Group.Prod",
+        "Mathlib.MeasureTheory.Integral.Prod",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part05.Tf022Part01Group1": {
+      "path": "lean/Conjectures/Tfc/Tf022Part05/Tf022Part01Group1.lean",
+      "sha256": "c8576f53e8281b23ad925870d33d5ca545e03a81960e90a84b9750466ca38eda",
+      "git_blob": "a92faf844ead825f1edeccd8ae77b738c0ecc6e9",
+      "provenance": [
+        "L-tfc-tf-022-05"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf022Part05.Tf000Group1",
+        "Conjectures.Tfc.Tf022Part05.Tf000Group3",
+        "Conjectures.Tfc.Tf022Part05.Tf001Group1",
+        "Conjectures.Tfc.Tf022Part05.Tf001Group2",
+        "Conjectures.Tfc.Tf022Part05.Tf004Group1",
+        "Conjectures.Tfc.Tf022Part05.Tf039Group1",
+        "Mathlib",
+        "Mathlib.Analysis.Normed.Module.RCLike.Real",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Continuity",
+        "Mathlib.MeasureTheory.Function.Holder",
+        "Mathlib.MeasureTheory.Function.LpSpace.ContinuousCompMeasurePreserving",
+        "Mathlib.Topology.MetricSpace.Equicontinuity",
+        "Mathlib.Topology.UniformSpace.Ascoli",
+        "Mathlib.Topology.UniformSpace.CompactConvergence"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part05.Tf022Part01Group2": {
+      "path": "lean/Conjectures/Tfc/Tf022Part05/Tf022Part01Group2.lean",
+      "sha256": "3064f02d9c72fb2078ab199691aa219b7ffac9b67ac66e8d5958adae9e4726a8",
+      "git_blob": "db311e50c97f16d133eb2df11604a81e9512dbf9",
+      "provenance": [
+        "L-tfc-tf-022-05"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf022Part05.Tf000Group1",
+        "Conjectures.Tfc.Tf022Part05.Tf022Part01Group1",
+        "Conjectures.Tfc.Tf022Part05.Tf039Group1",
+        "Conjectures.Tfc.Tf022Part05.Tf039Group5",
+        "Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional",
+        "Mathlib.Analysis.MeanInequalitiesPow",
+        "Mathlib.Analysis.SpecialFunctions.ExpDeriv",
+        "Mathlib.Geometry.Euclidean.Inversion.Calculus",
+        "Mathlib.MeasureTheory.Function.Jacobian",
+        "Mathlib.MeasureTheory.Integral.DominatedConvergence"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part05.Tf022Part01Group3": {
+      "path": "lean/Conjectures/Tfc/Tf022Part05/Tf022Part01Group3.lean",
+      "sha256": "a2bae3ffe4800e44dff20557a16d44d0014a31928b2be7dbd517eac4b0312c8a",
+      "git_blob": "3e5e6923f46315f32328c17191436355ad641e87",
+      "provenance": [
+        "L-tfc-tf-022-05"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf022Part05.Tf000Group1",
+        "Conjectures.Tfc.Tf022Part05.Tf000Group2",
+        "Conjectures.Tfc.Tf022Part05.Tf022Part01Group1",
+        "Conjectures.Tfc.Tf022Part05.Tf022Part01Group2",
+        "Mathlib.MeasureTheory.Constructions.HaarToSphere",
+        "Mathlib.MeasureTheory.Function.JacobianOneDim",
+        "Mathlib.MeasureTheory.Integral.IntegralEqImproper",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls",
+        "Mathlib.Order.Filter.AtTopBot.Basic",
+        "Mathlib.Probability.Distributions.Beta",
+        "Mathlib.Topology.UniformSpace.LocallyUniformConvergence"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part05.Tf039Group1": {
+      "path": "lean/Conjectures/Tfc/Tf022Part05/Tf039Group1.lean",
+      "sha256": "0a06706e85d1cd6eadfe914b2f29e2278b804cc55b694ec070decb33ccab0541",
+      "git_blob": "e32f7804b31c1a281b81c8d5840ed166ddae301d",
+      "provenance": [
+        "L-tfc-tf-022-05"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf022Part05.Tf000Group1",
+        "Conjectures.Tfc.Tf022Part05.Tf000Group3",
+        "Mathlib.Analysis.Calculus.Deriv.Slope",
+        "Mathlib.Analysis.Convex.SpecificFunctions.Basic",
+        "Mathlib.Analysis.MeanInequalities",
+        "Mathlib.Analysis.SpecialFunctions.Gamma.Deriv",
+        "Mathlib.Analysis.SpecialFunctions.Integrals.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Deriv",
+        "Mathlib.MeasureTheory.Constructions.HaarToSphere",
+        "Mathlib.MeasureTheory.Group.Prod",
+        "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+        "Mathlib.MeasureTheory.Integral.MeanInequalities",
+        "Mathlib.MeasureTheory.Integral.Prod",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part05.Tf039Group2": {
+      "path": "lean/Conjectures/Tfc/Tf022Part05/Tf039Group2.lean",
+      "sha256": "474fd9f1252c7e2473ad50f29ff3e7d633951ec155baf5cd97a670cb2ab40a15",
+      "git_blob": "746edb7fdfd35484de59e16925b3fa5177841411",
+      "provenance": [
+        "L-tfc-tf-022-05"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf022Part05.Tf000Group1",
+        "Conjectures.Tfc.Tf022Part05.Tf000Group3",
+        "Conjectures.Tfc.Tf022Part05.Tf004Group1",
+        "Conjectures.Tfc.Tf022Part05.Tf039Group1",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics",
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "Mathlib.MeasureTheory.Integral.Bochner.Set",
+        "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+        "Mathlib.Order.ConditionallyCompleteLattice.Basic",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Topology.Order.Basic",
+        "Mathlib.Topology.Order.Compact"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part05.Tf039Group3": {
+      "path": "lean/Conjectures/Tfc/Tf022Part05/Tf039Group3.lean",
+      "sha256": "c5f8983527404dcdc5cf52e157d4da779d404a020de07f01f1f24907212003e8",
+      "git_blob": "7c232e9df2989c86e7ce52657c49d8f560f6f439",
+      "provenance": [
+        "L-tfc-tf-022-05"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf022Part05.Tf000Group1",
+        "Conjectures.Tfc.Tf022Part05.Tf039Group1",
+        "Conjectures.Tfc.Tf022Part05.Tf039Group2",
+        "Mathlib.Algebra.Order.Ring.Abs",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Continuity",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Deriv",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Integral",
+        "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+        "Mathlib.MeasureTheory.Integral.Lebesgue.Add",
+        "Mathlib.MeasureTheory.Integral.Prod",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+        "Mathlib.Tactic",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Topology.Instances.ENNReal.Lemmas",
+        "Mathlib.Topology.Order.LiminfLimsup"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part05.Tf039Group4": {
+      "path": "lean/Conjectures/Tfc/Tf022Part05/Tf039Group4.lean",
+      "sha256": "681041011b30b85f52dbee67a299697e91ed73685fad674487880488defc972f",
+      "git_blob": "ebcc8ec09421c608de538eb540e0b948b44ddecb",
+      "provenance": [
+        "L-tfc-tf-022-05"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf022Part05.Tf001Group1",
+        "Conjectures.Tfc.Tf022Part05.Tf039Group1",
+        "Conjectures.Tfc.Tf022Part05.Tf039Group3",
+        "Mathlib.Analysis.Calculus.Deriv.Abs",
+        "Mathlib.Analysis.Calculus.Deriv.Pow",
+        "Mathlib.Analysis.Calculus.Deriv.Slope",
+        "Mathlib.Analysis.InnerProductSpace.Projection.Reflection",
+        "Mathlib.Analysis.Real.Sqrt",
+        "Mathlib.Analysis.SpecialFunctions.Integrals.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Deriv",
+        "Mathlib.MeasureTheory.Constructions.HaarToSphere",
+        "Mathlib.MeasureTheory.Function.LocallyIntegrable",
+        "Mathlib.MeasureTheory.Group.Integral",
+        "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+        "Mathlib.MeasureTheory.Integral.Prod",
+        "Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls",
+        "Mathlib.Tactic",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Topology.Homeomorph.Lemmas"
+      ]
+    },
+    "Conjectures.Tfc.Tf022Part05.Tf039Group5": {
+      "path": "lean/Conjectures/Tfc/Tf022Part05/Tf039Group5.lean",
+      "sha256": "3ea1053d1b680ef8a341e69555cfa57983d6b1cc21fad30366622ad90cb99be8",
+      "git_blob": "82e1aba7be4e131459d2bbb2314d2d549a98677e",
+      "provenance": [
+        "L-tfc-tf-022-05"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf022Part05.Tf000Group3",
+        "Conjectures.Tfc.Tf022Part05.Tf039Group1",
+        "Conjectures.Tfc.Tf022Part05.Tf039Group3",
+        "Conjectures.Tfc.Tf022Part05.Tf039Group4",
+        "Mathlib.Analysis.Real.Sqrt",
+        "Mathlib.Analysis.SpecificLimits.Basic",
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "Mathlib.MeasureTheory.Integral.Bochner.Set",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+        "Mathlib.Order.ConditionallyCompleteLattice.Basic",
+        "Mathlib.Tactic.Choose",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.Push"
+      ]
+    },
+    "Conjectures.Tfc.Tf023": {
+      "path": "lean/Conjectures/Tfc/Tf023.lean",
+      "sha256": "5e7f4b15386121a480e9551373c0d2fc6845f39001b7a01e7070e7cdbde79177",
+      "git_blob": "b981f649f5893d1a43e1c81632b4fb4a16ec2c8f",
+      "provenance": [
+        "L-tfc-tf-023"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.Tf023.MomentContradiction",
+        "Conjectures.Tfc.Tf023.WeightedCompactness"
+      ]
+    },
+    "Conjectures.Tfc.Tf023.AlignedPde": {
+      "path": "lean/Conjectures/Tfc/Tf023/AlignedPde.lean",
+      "sha256": "3575deb09224ae45a2062f0636c8c416a7aad191fe60769a34cd10fff0b27e24",
+      "git_blob": "0d1551eb68dcc2ed47ecadbdce48af4ac06af36d",
+      "provenance": [
+        "L-tfc-tf-023"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.Tf023.RieszEstimates"
+      ]
+    },
+    "Conjectures.Tfc.Tf023.BubbleNondegeneracy": {
+      "path": "lean/Conjectures/Tfc/Tf023/BubbleNondegeneracy.lean",
+      "sha256": "ab642dce0f7baa2ea5cb0941c66f809904fa6b18e4807b0fecd4ffd14915289b",
+      "git_blob": "ff6679dbc08667e9c444d62eb8a38139fe28e01b",
+      "provenance": [
+        "L-tfc-tf-023"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.Tf023.ZonalHarmonic",
+        "Conjectures.Tfc.Tf022Part02"
+      ]
+    },
+    "Conjectures.Tfc.Tf023.IdentifyMode": {
+      "path": "lean/Conjectures/Tfc/Tf023/IdentifyMode.lean",
+      "sha256": "d531de075cabe28ac4cb2f9532284c3bcb62808b09aae7cbadd83f5df421c12a",
+      "git_blob": "2ed2647ca0602def877df4210e5f771bb000f07d",
+      "provenance": [
+        "L-tfc-tf-023"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.Tf023.RieszEstimates"
+      ]
+    },
+    "Conjectures.Tfc.Tf023.LimitData": {
+      "path": "lean/Conjectures/Tfc/Tf023/LimitData.lean",
+      "sha256": "7607188aaf6b1d127321db8f6688423b818df758ad38b8ff7cb38e15c5746425",
+      "git_blob": "b9a8d6d675dc4955c581eb6de3a5245a62e7d994",
+      "provenance": [
+        "L-tfc-tf-023"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.Tf023.BubbleNondegeneracy",
+        "Conjectures.Tfc.Tf023.PeakAndAligned"
+      ]
+    },
+    "Conjectures.Tfc.Tf023.MomentContradiction": {
+      "path": "lean/Conjectures/Tfc/Tf023/MomentContradiction.lean",
+      "sha256": "66ba92d2fa97f04d6db141c05794570517beb7449c7c81d0875e65a3582d1ba5",
+      "git_blob": "e2d870e702203eb2e6021cf3790a4b58b05c6f30",
+      "provenance": [
+        "L-tfc-tf-023"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.Tf023.MomentHelpers",
+        "Conjectures.Tfc.Tf023.AlignedPde"
+      ]
+    },
+    "Conjectures.Tfc.Tf023.MomentHelpers": {
+      "path": "lean/Conjectures/Tfc/Tf023/MomentHelpers.lean",
+      "sha256": "4679361f5cdb9a6a4b36344f65b3027e4ce7ddeb97b64b0f747ab275716bb995",
+      "git_blob": "8a26eeeb0f84b65285d64d29c14057838ac39ced",
+      "provenance": [
+        "L-tfc-tf-023"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.Tf023.LimitData"
+      ]
+    },
+    "Conjectures.Tfc.Tf023.PeakAndAligned": {
+      "path": "lean/Conjectures/Tfc/Tf023/PeakAndAligned.lean",
+      "sha256": "733e254d193f838247260a012ab1ab66a598b1e70820364e27c6720eeae8d496",
+      "git_blob": "669ea85d478174b273790c0133042185e9b78797",
+      "provenance": [
+        "L-tfc-tf-023"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.Tf022Part02",
+        "Conjectures.Tfc.Tf022Part03",
+        "Conjectures.Tfc.Tf022Part04",
+        "Conjectures.Tfc.Tf022Part05"
+      ]
+    },
+    "Conjectures.Tfc.Tf023.RieszEstimates": {
+      "path": "lean/Conjectures/Tfc/Tf023/RieszEstimates.lean",
+      "sha256": "3a44c5d3c1d57cf739a15d9af5a917b264ced40be18b53ecf6ed252e69c2eb74",
+      "git_blob": "d5f0afd5642d9f5244acce16d47b837d0d78a456",
+      "provenance": [
+        "L-tfc-tf-023"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.Tf023.BubbleNondegeneracy",
+        "Conjectures.Tfc.Tf023.PeakAndAligned"
+      ]
+    },
+    "Conjectures.Tfc.Tf023.WeightedAscoli": {
+      "path": "lean/Conjectures/Tfc/Tf023/WeightedAscoli.lean",
+      "sha256": "8e1334ce7b8c832f625963e2f4779442fd18ae74385a61350bfc4893965668ac",
+      "git_blob": "69498ad1afe60a47f2ebde958181ba5571b2831b",
+      "provenance": [
+        "L-tfc-tf-023"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.Tf023.RieszEstimates"
+      ]
+    },
+    "Conjectures.Tfc.Tf023.WeightedCompactness": {
+      "path": "lean/Conjectures/Tfc/Tf023/WeightedCompactness.lean",
+      "sha256": "90fcfa0d47756c67cb086530731d3a608e7ba54bae01788dfe6882d201cbd07f",
+      "git_blob": "aacde318cb8ff282d9ddd2d3c5a6e9e2462180c6",
+      "provenance": [
+        "L-tfc-tf-023"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.Tf023.AlignedPde",
+        "Conjectures.Tfc.Tf023.LimitData",
+        "Conjectures.Tfc.Tf023.WeightedAscoli",
+        "Conjectures.Tfc.Tf023.IdentifyMode"
+      ]
+    },
+    "Conjectures.Tfc.Tf023.ZonalHarmonic": {
+      "path": "lean/Conjectures/Tfc/Tf023/ZonalHarmonic.lean",
+      "sha256": "f951aba4613d74fd2ef132d030cb8beb7c0dcbb9c7e8b4cbf4bcbf29c335f959",
+      "git_blob": "75a562e0b2235ea4fe80a5a5e5f50508e576e5a2",
+      "provenance": [
+        "L-tfc-tf-023"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.Remark11SphereTransport"
+      ]
+    },
+    "Conjectures.Tfc.Tf027.AlphaZeroBall": {
+      "path": "lean/Conjectures/Tfc/Tf027/AlphaZeroBall.lean",
+      "sha256": "58b30b2ac1e5ef4091e6b69bb0acc8f556ee1de1be26fb6fa2be59875a2de049",
+      "git_blob": "63e46c008cd9ee6071c7843a728cad2b1ac8ed10",
+      "provenance": [
+        "L-tfc-tf-027"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf027.AlphaZeroQuotient",
+        "Conjectures.Tfc.Tf027.AlphaZeroCorrelationIntegral",
+        "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Linarith"
+      ]
+    },
+    "Conjectures.Tfc.Tf027.AlphaZeroBallDifference": {
+      "path": "lean/Conjectures/Tfc/Tf027/AlphaZeroBallDifference.lean",
+      "sha256": "fabc86473d7da2f2485fe1eb506ee8550760565d142820bd96dcf936c3044991",
+      "git_blob": "0a1b01bc30eae73b26dffc4706df3d72bc112f04",
+      "provenance": [
+        "L-tfc-tf-027"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf027.AlphaZeroRadialPhase",
+        "Conjectures.Tfc.Tf027.AlphaZeroPhaseVolume",
+        "Mathlib.MeasureTheory.Integral.Bochner.Set",
+        "Mathlib.Tactic.Linarith"
+      ]
+    },
+    "Conjectures.Tfc.Tf027.AlphaZeroBallLimit": {
+      "path": "lean/Conjectures/Tfc/Tf027/AlphaZeroBallLimit.lean",
+      "sha256": "74000ca59d6ff9331ee921a5120dfd1ca56fb037c1d61ce47ff9cc17851adcce",
+      "git_blob": "31e18eb99f4d4f624e04d79707e65d2495426887",
+      "provenance": [
+        "L-tfc-tf-027"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf027.AlphaZeroBall",
+        "Conjectures.Tfc.Tf027.AlphaZeroCutoff",
+        "Conjectures.Tfc.Tf027.AlphaZeroInteractionBounds",
+        "Mathlib.Topology.Order.Basic",
+        "Mathlib.Tactic.Linarith"
+      ]
+    },
+    "Conjectures.Tfc.Tf027.AlphaZeroCorrelation": {
+      "path": "lean/Conjectures/Tfc/Tf027/AlphaZeroCorrelation.lean",
+      "sha256": "f858aa093bbea41671945443ea28326a958308393a32054e6f011534c04c0830",
+      "git_blob": "ef8a2f6855b1d162fec2bf3b4e692dadbebac33a",
+      "provenance": [
+        "L-tfc-tf-027"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.Representatives",
+        "Mathlib.MeasureTheory.Group.Prod",
+        "Mathlib.MeasureTheory.Integral.Prod",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Conjectures.Tfc.Tf027.AlphaZeroCorrelationIntegral": {
+      "path": "lean/Conjectures/Tfc/Tf027/AlphaZeroCorrelationIntegral.lean",
+      "sha256": "dc9e637c5c362f50d6a9ee2f489761ee342776e70f78b8fc2e69996b405ba6da",
+      "git_blob": "0994886f79c8f583b0147cc2559957f151935b43",
+      "provenance": [
+        "L-tfc-tf-027"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf027.AlphaZeroCorrelation",
+        "Conjectures.Tfc.Tf000.UniversalIntegrability",
+        "Mathlib.MeasureTheory.Group.Prod",
+        "Mathlib.MeasureTheory.Integral.Prod",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Conjectures.Tfc.Tf027.AlphaZeroCutoff": {
+      "path": "lean/Conjectures/Tfc/Tf027/AlphaZeroCutoff.lean",
+      "sha256": "a03c5246ec082c27cd4d7640f93edb9c1eebed29a2b77c15b08848963bf00774",
+      "git_blob": "e56adac8af326edca515587d1fd0b36c627ff4ec",
+      "provenance": [
+        "L-tfc-tf-027"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf027.AlphaZeroPolar",
+        "Conjectures.Tfc.Tf027.AlphaZeroCorrelationIntegral",
+        "Conjectures.Tfc.Tf000.Covariance",
+        "Mathlib.Topology.Order.Basic",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Conjectures.Tfc.Tf027.AlphaZeroGroundCapture": {
+      "path": "lean/Conjectures/Tfc/Tf027/AlphaZeroGroundCapture.lean",
+      "sha256": "2fc8b54456e695c4bccba1834f3b9ef01a75662baa0f53a922612afd74d436f4",
+      "git_blob": "c0f42b4ea74f24c9792edb170566b1313ced103e",
+      "provenance": [
+        "L-tfc-tf-027"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf027.AlphaZeroBallLimit",
+        "Mathlib.Topology.Order.Basic",
+        "Mathlib.Tactic.Linarith"
+      ]
+    },
+    "Conjectures.Tfc.Tf027.AlphaZeroInteractionBounds": {
+      "path": "lean/Conjectures/Tfc/Tf027/AlphaZeroInteractionBounds.lean",
+      "sha256": "b4f6eeafa0df5d6580f94ee86e46bf6bcb3b526598ab292b9b9f1132c62aeb64",
+      "git_blob": "79519f88368b6ba595795b1c490934c58e69ecd8",
+      "provenance": [
+        "L-tfc-tf-027"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf027.AlphaZeroMoments",
+        "Conjectures.Tfc.Tf027.AlphaZeroPolar",
+        "Conjectures.Tfc.Tf027.AlphaZeroYoung",
+        "Conjectures.Tfc.Tf000.UniversalIntegrability",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Conjectures.Tfc.Tf027.AlphaZeroKernelConstants": {
+      "path": "lean/Conjectures/Tfc/Tf027/AlphaZeroKernelConstants.lean",
+      "sha256": "94a48b78022769924b56b0fc40361d2555366690b007aa6c968eb86b6cc0030a",
+      "git_blob": "f475db53999caf2a702e89a7c4097adf93795315",
+      "provenance": [
+        "L-tfc-tf-027"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.Definitions",
+        "Mathlib.Analysis.SpecialFunctions.Gamma.Deriv",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Deriv",
+        "Mathlib.Analysis.Calculus.Deriv.Slope",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Conjectures.Tfc.Tf027.AlphaZeroMoments": {
+      "path": "lean/Conjectures/Tfc/Tf027/AlphaZeroMoments.lean",
+      "sha256": "0f8b8d2217218a6b130a1d580cfa9f8562695a9ae23b566e5fad5f912ea19217",
+      "git_blob": "0187221b829089df688a5e992e0b5a268907c794",
+      "provenance": [
+        "L-tfc-tf-027"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf027.AlphaZeroQuotient",
+        "Conjectures.Tfc.Tf000.RieszSplitLp",
+        "Mathlib.Analysis.MeanInequalities",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Conjectures.Tfc.Tf027.AlphaZeroPhaseCapture": {
+      "path": "lean/Conjectures/Tfc/Tf027/AlphaZeroPhaseCapture.lean",
+      "sha256": "014200a25a9f8832bf8d00ac06cad6a4c786928b843d7b46e02f285385829a94",
+      "git_blob": "349dca77608adbf184724c5a22c9df6b7dff1305",
+      "provenance": [
+        "L-tfc-tf-027"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf027.AlphaZeroGroundCapture",
+        "Conjectures.Tfc.Tf027.AlphaZeroThreshold",
+        "Mathlib.Topology.Order.Basic",
+        "Mathlib.Tactic.Linarith"
+      ]
+    },
+    "Conjectures.Tfc.Tf027.AlphaZeroPhaseVolume": {
+      "path": "lean/Conjectures/Tfc/Tf027/AlphaZeroPhaseVolume.lean",
+      "sha256": "896221324b7f30720582ad2c06bd1208afd0c3ccbc666867b5d4f5230aec7ff4",
+      "git_blob": "91dacb7679c552e5661b9363c66496690016588d",
+      "provenance": [
+        "L-tfc-tf-027"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf027.AlphaZeroPhaseCapture",
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Conjectures.Tfc.Tf027.AlphaZeroPolar": {
+      "path": "lean/Conjectures/Tfc/Tf027/AlphaZeroPolar.lean",
+      "sha256": "c096b05ee7c18103cbe41e56127d64d272d0da608a521bac969e744a20b05560",
+      "git_blob": "9a5dd0e5f4a2be9e3c61cadcb3c9c85ad7ae1435",
+      "provenance": [
+        "L-tfc-tf-027"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf027.AlphaZeroKernelConstants",
+        "Conjectures.Tfc.Tf027.AlphaZeroCorrelation",
+        "Conjectures.Tfc.Tf000.RieszSplitLp",
+        "Mathlib.MeasureTheory.Constructions.HaarToSphere",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls",
+        "Mathlib.Analysis.SpecialFunctions.Integrals.Basic",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Conjectures.Tfc.Tf027.AlphaZeroQuotient": {
+      "path": "lean/Conjectures/Tfc/Tf027/AlphaZeroQuotient.lean",
+      "sha256": "9311d281fc5aa65c07d837e2d4f91b4d6246686b9d26806142b91e62290407dd",
+      "git_blob": "8f7ac9e88e9da79d732f8705bd308b3f6f0a0755",
+      "provenance": [
+        "L-tfc-tf-027"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf027.P2MassScaling",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Conjectures.Tfc.Tf027.AlphaZeroRadialPhase": {
+      "path": "lean/Conjectures/Tfc/Tf027/AlphaZeroRadialPhase.lean",
+      "sha256": "fd9c00b26ca9ab7703c0e26ea9dc856be68553362444992131c7546e73c6ed30",
+      "git_blob": "f17189bf80bb0dedb48f7eacccd7052ad8b4bc1b",
+      "provenance": [
+        "L-tfc-tf-027"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf027.AlphaZeroPhaseCapture",
+        "Conjectures.Tfc.Tf027.OriginalRadial",
+        "Mathlib.Order.ConditionallyCompleteLattice.Basic",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+        "Mathlib.Tactic.Linarith"
+      ]
+    },
+    "Conjectures.Tfc.Tf027.AlphaZeroStrictScalar": {
+      "path": "lean/Conjectures/Tfc/Tf027/AlphaZeroStrictScalar.lean",
+      "sha256": "250d2beacc0b3d59f49abfebb59ea4f0134f8317492bb73502ba8d9d3792dd33",
+      "git_blob": "ab90a4e9c700ff12b8dd952e5c889811d0976f79",
+      "provenance": [
+        "L-tfc-tf-027"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf027.AlphaZeroMoments",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics",
+        "Mathlib.Topology.Order.Compact",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Conjectures.Tfc.Tf027.AlphaZeroStrictShape": {
+      "path": "lean/Conjectures/Tfc/Tf027/AlphaZeroStrictShape.lean",
+      "sha256": "ead82b122599659970073cdb89d3455edc5fc189c42d75fb25de46d55bfeffd8",
+      "git_blob": "acea40a4cb1d6c613b2c087e5d3aa384fa5e25c4",
+      "provenance": [
+        "L-tfc-tf-027"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf027.AlphaZeroBallDifference",
+        "Mathlib.Analysis.MeanInequalitiesPow",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Conjectures.Tfc.Tf027.AlphaZeroThreshold": {
+      "path": "lean/Conjectures/Tfc/Tf027/AlphaZeroThreshold.lean",
+      "sha256": "3638ad84803aef3352267cc0cf0413e0ce213056efcc4d8330153e339cb23e92",
+      "git_blob": "c3f712eb7679258d7a95908bedf35c9ae679094d",
+      "provenance": [
+        "L-tfc-tf-027"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf027.AlphaZeroStrictScalar",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Conjectures.Tfc.Tf027.AlphaZeroYoung": {
+      "path": "lean/Conjectures/Tfc/Tf027/AlphaZeroYoung.lean",
+      "sha256": "af9ab69e53a9a286a61b3a6d00499a8022763c7f96bef68346bb016da78f4ca2",
+      "git_blob": "08ce5c566e20c83c33e3134ac549df57d0000792",
+      "provenance": [
+        "L-tfc-tf-027"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf027.AlphaZeroCorrelation",
+        "Conjectures.Tfc.Tf000.YoungEnergy",
+        "Mathlib.MeasureTheory.Integral.MeanInequalities",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Conjectures.Tfc.Tf027.OriginalRadial": {
+      "path": "lean/Conjectures/Tfc/Tf027/OriginalRadial.lean",
+      "sha256": "768a46ff7551cf75855f8edce809795173c541c5570cb1ce6bd84d3755128c55",
+      "git_blob": "d4ba67c4ae89c0d4dca790a9ed6d048586178003",
+      "provenance": [
+        "L-tfc-tf-027"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.OriginalSymmetry",
+        "Conjectures.Tfc.Tf004.SolutionRegularity"
+      ]
+    },
+    "Conjectures.Tfc.Tf027.P2MassMoments": {
+      "path": "lean/Conjectures/Tfc/Tf027/P2MassMoments.lean",
+      "sha256": "9561d401a9249fad33390259e84bbe85b3152297a4477a272d8b96ce41ac4fbf",
+      "git_blob": "fe1f3f662059d8c43a0da686fcf9dddca91a0f30",
+      "provenance": [
+        "L-tfc-tf-027"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.ConstraintConsequences",
+        "Conjectures.Tfc.Tf000.FixedCostInteraction",
+        "Mathlib.Analysis.Convex.SpecificFunctions.Basic"
+      ]
+    },
+    "Conjectures.Tfc.Tf027.P2MassScaling": {
+      "path": "lean/Conjectures/Tfc/Tf027/P2MassScaling.lean",
+      "sha256": "4bd84a532e6f094746200870479aff21b13cbde07082095d0b2570430e2f41cc",
+      "git_blob": "0d95dcab7ef426a8dd3cc50c7739bcad7f85f03a",
+      "provenance": [
+        "L-tfc-tf-027"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf027.P2MassMoments"
+      ]
+    },
+    "Conjectures.Tfc.Tf039.CriticalProfileHelly": {
+      "path": "lean/Conjectures/Tfc/Tf039/CriticalProfileHelly.lean",
+      "sha256": "883e9d235457843a9e06c18aaabbec3739519b87d020adc1f5157ecaa0133b6a",
+      "git_blob": "860d54d7f0af3bf4eff2ec51a20f2ec79e1f1d6f",
+      "provenance": [
+        "L-tfc-tf-039"
+      ],
+      "imports": [
+        "Mathlib.Data.Rat.Encodable",
+        "Mathlib.Data.Real.Archimedean",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Topology.Instances.Real.Lemmas",
+        "Mathlib.Topology.Metrizable.Real",
+        "Mathlib.Topology.Order.Compact",
+        "Mathlib.Topology.Order.Monotone",
+        "Mathlib.Topology.Sequences"
+      ]
+    },
+    "Conjectures.Tfc.Tf039.P2MassPotentialOrder": {
+      "path": "lean/Conjectures/Tfc/Tf039/P2MassPotentialOrder.lean",
+      "sha256": "83ff6346c1ba317b1df6cbbeb841b1d5c72e0879ee20d86f61e839c9da37c51c",
+      "git_blob": "e7c31d2802e0b6fc26f3026912ec14ef89ac5727",
+      "provenance": [
+        "L-tfc-tf-039"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf000.ReflectionDirection",
+        "Conjectures.Tfc.Tf004.OriginalRepresentatives",
+        "Conjectures.Tfc.Tf004.SolutionPotential"
+      ]
+    },
+    "Conjectures.Tfc.Tf046SmoothTests": {
+      "path": "lean/Conjectures/Tfc/Tf046SmoothTests.lean",
+      "sha256": "33ef854a8311271723c10e19e6fefe5a0adec9c4b9a4947663d126177eca272c",
+      "git_blob": "872c997ed97aa11a7e29730b3e7b82b420f221b6",
+      "provenance": [
+        "L-tfc-tf-046-smooth-tests"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf046SmoothTests.ConcentrationData"
+      ]
+    },
+    "Conjectures.Tfc.Tf046SmoothTests.Centered": {
+      "path": "lean/Conjectures/Tfc/Tf046SmoothTests/Centered.lean",
+      "sha256": "834f1eb309bafa489f052ab2faa7c58bc9a7dae38440b93e80a6f92a7c33ec05",
+      "git_blob": "b37110435a3cac629ea8606e309e2b4a1e3c8461",
+      "provenance": [
+        "L-tfc-tf-046-smooth-tests"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.Tf000.OriginalSymmetry",
+        "Conjectures.Tfc.Tf004.OriginalRepresentatives"
+      ]
+    },
+    "Conjectures.Tfc.Tf046SmoothTests.ConcentrationData": {
+      "path": "lean/Conjectures/Tfc/Tf046SmoothTests/ConcentrationData.lean",
+      "sha256": "f4dbcb3a3e075d8ec61552536c8a64bd639f00a69a786c4015aabadb2c62ac37",
+      "git_blob": "f2f8431259721c0271e76ad1d440d93daf90a6bf",
+      "provenance": [
+        "L-tfc-tf-046-smooth-tests"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf046SmoothTests.Centered",
+        "Conjectures.Tfc.Tf027.AlphaZeroStrictShape"
+      ]
+    },
+    "Conjectures.Tfc.Tf079Part01": {
+      "path": "lean/Conjectures/Tfc/Tf079Part01.lean",
+      "sha256": "6c37cf85c230c2796e69200fc8393826dfd27244912861fca50f69d5661ea040",
+      "git_blob": "3ab797a00000e14b6f325a2b5471816ba8df4900",
+      "provenance": [
+        "L-tfc-tf-079-part-01"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf079Part01.Galerkin"
+      ]
+    },
+    "Conjectures.Tfc.Tf079Part01.AngularCore": {
+      "path": "lean/Conjectures/Tfc/Tf079Part01/AngularCore.lean",
+      "sha256": "b7ed268240d1915c35082ac50826c24cabc2857501fd88aa6af9afe674f0996a",
+      "git_blob": "7dda45b239e49860c859004f73f93b5c8d7067ae",
+      "provenance": [
+        "L-tfc-tf-079-part-01"
+      ],
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "Conjectures.Tfc.Tf079Part01.Charts": {
+      "path": "lean/Conjectures/Tfc/Tf079Part01/Charts.lean",
+      "sha256": "d4616d7fe7bf908b6eed884e438cb4e5e59dc1936eabcfb678d2eab1d4c98918",
+      "git_blob": "82b415bc10319e35f77031fcc458f450e3c53cce",
+      "provenance": [
+        "L-tfc-tf-079-part-01"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf079Part01.Compact",
+        "Conjectures.Tfc.V2K3",
+        "Conjectures.Tfc.Tf004.OriginalInverse",
+        "Conjectures.Tfc.Tf004.SolutionPotential"
+      ]
+    },
+    "Conjectures.Tfc.Tf079Part01.Compact": {
+      "path": "lean/Conjectures/Tfc/Tf079Part01/Compact.lean",
+      "sha256": "528161feb7d92ec55b0221380bdcf3fc74e9b8c195a5e9ed3dfe139937d67c8f",
+      "git_blob": "0f5e98c82aaf7521b767720e677b40a9410db251",
+      "provenance": [
+        "L-tfc-tf-079-part-01"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf079Part01.Riesz",
+        "Conjectures.Tfc.Tf039.CriticalProfileHelly"
+      ]
+    },
+    "Conjectures.Tfc.Tf079Part01.Galerkin": {
+      "path": "lean/Conjectures/Tfc/Tf079Part01/Galerkin.lean",
+      "sha256": "31ee77d377e605e5d2e2033e738b4169d7756094881241e97e93a3456788eda4",
+      "git_blob": "2dc44f6e2b1e9f93e206c28521f7817516763cb6",
+      "provenance": [
+        "L-tfc-tf-079-part-01"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf079Part01.Nodal",
+        "Conjectures.Tfc.Tf079Part01.PlanarCore",
+        "Conjectures.Tfc.Tf079Part01.AngularCore"
+      ]
+    },
+    "Conjectures.Tfc.Tf079Part01.Nodal": {
+      "path": "lean/Conjectures/Tfc/Tf079Part01/Nodal.lean",
+      "sha256": "0b9d85d502dfab83ef9c84f40eaa1fa6b982b0fd74e754bf1a2b0e795f50b4e8",
+      "git_blob": "55df947af5ad0453476a62d55348d4368c4fb681",
+      "provenance": [
+        "L-tfc-tf-079-part-01"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf079Part01.Charts",
+        "Conjectures.Tfc.Tf039.P2MassPotentialOrder"
+      ]
+    },
+    "Conjectures.Tfc.Tf079Part01.PlanarCore": {
+      "path": "lean/Conjectures/Tfc/Tf079Part01/PlanarCore.lean",
+      "sha256": "61f567e4a6b72b827e41e1a5638fade688658d0b772d791a00c3441cd3011b13",
+      "git_blob": "ef233ebb937f014d32ae220adb1dc0be0a2e8378",
+      "provenance": [
+        "L-tfc-tf-079-part-01"
+      ],
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "Conjectures.Tfc.Tf079Part01.Riesz": {
+      "path": "lean/Conjectures/Tfc/Tf079Part01/Riesz.lean",
+      "sha256": "42f27d645e0d261dd37a138665f794bf158a6bbf114b713550cbfe7aa86cd6b1",
+      "git_blob": "03a063dbf8f770d9660f75884671d412d09cb853",
+      "provenance": [
+        "L-tfc-tf-079-part-01"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.Tf001"
+      ]
+    },
+    "Conjectures.Tfc.UniversalUniqueness": {
+      "path": "lean/Conjectures/Tfc/UniversalUniqueness.lean",
+      "sha256": "e9ab3087c7f61375e45444bdf4a97ea4246178f2d5cbf7682e47a8a649c32907",
+      "git_blob": "715e7b5d808f496f22021a1d022a451fa5dd584a",
+      "provenance": [
+        "L-tfc-universal-uniqueness"
+      ],
+      "imports": [
+        "Conjectures.Tfc.UniversalUniqueness.NightSector",
+        "Conjectures.Tfc.UniversalUniqueness.NightSmall",
+        "Conjectures.Tfc.UniversalUniqueness.NightNorth",
+        "Conjectures.Tfc.UniversalUniqueness.NightHigh",
+        "Conjectures.Tfc.UniversalUniqueness.NightNewton5",
+        "Conjectures.Tfc.UniversalUniqueness.NightFrac6"
+      ]
+    },
+    "Conjectures.Tfc.UniversalUniqueness.NightContact": {
+      "path": "lean/Conjectures/Tfc/UniversalUniqueness/NightContact.lean",
+      "sha256": "995fcdcc0024f4d496c9ca4c606a95400311cfad941788e273dec5936fdc4801",
+      "git_blob": "7c6f7d32c0c2e2c803af073c05301c8c05d5f9a6",
+      "provenance": [
+        "L-tfc-universal-uniqueness"
+      ],
+      "imports": [
+        "Conjectures.Tfc.Tf079Part01"
+      ]
+    },
+    "Conjectures.Tfc.UniversalUniqueness.NightFrac1": {
+      "path": "lean/Conjectures/Tfc/UniversalUniqueness/NightFrac1.lean",
+      "sha256": "8ab1ef533bf74a31174c824cacbb934f7bef2b21df9f760f1e4464187a5ed6d6",
+      "git_blob": "6c9a2832080e1c52e4a432da807d2d41fbceb138",
+      "provenance": [
+        "L-tfc-universal-uniqueness"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.UniversalUniqueness.NightMass1",
+        "Conjectures.Tfc.Tf000.KernelIntegrability",
+        "Conjectures.Tfc.Tf000.LocalIntegrability",
+        "Conjectures.Tfc.Tf004.OriginalRepresentatives",
+        "Conjectures.Tfc.Tf039.P2MassPotentialOrder"
+      ]
+    },
+    "Conjectures.Tfc.UniversalUniqueness.NightFrac2": {
+      "path": "lean/Conjectures/Tfc/UniversalUniqueness/NightFrac2.lean",
+      "sha256": "fbbe36684a0224733e8f30a758d8fe4e5df09eb0b6a7d16d44a87c2ccd8a346f",
+      "git_blob": "768ba6ba8c85ac86a99c546f873a5420d551aa11",
+      "provenance": [
+        "L-tfc-universal-uniqueness"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.UniversalUniqueness.NightFrac1",
+        "Conjectures.Tfc.UniversalUniqueness.NightMass1",
+        "Conjectures.Tfc.UniversalUniqueness.NightNewton1"
+      ]
+    },
+    "Conjectures.Tfc.UniversalUniqueness.NightFrac3": {
+      "path": "lean/Conjectures/Tfc/UniversalUniqueness/NightFrac3.lean",
+      "sha256": "d94a3c1efdc2c423bb0b83211a992bc9871ef0e02289814201543a153f5fa770",
+      "git_blob": "5fadb17fb6a87903cf849d546155c7005234a63a",
+      "provenance": [
+        "L-tfc-universal-uniqueness"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.UniversalUniqueness.NightFrac1",
+        "Conjectures.Tfc.UniversalUniqueness.NightFrac2",
+        "Conjectures.Tfc.UniversalUniqueness.NightNewton1",
+        "Conjectures.Tfc.Tf000.Covariance",
+        "Conjectures.Tfc.Tf000.KernelIntegrability"
+      ]
+    },
+    "Conjectures.Tfc.UniversalUniqueness.NightFrac4": {
+      "path": "lean/Conjectures/Tfc/UniversalUniqueness/NightFrac4.lean",
+      "sha256": "deb5fd1695b3b9aca6d3947927c72016019fcb679926a7a48458193ba7b7231b",
+      "git_blob": "f6895893dcdbbd885a6bbc29ce8fccb6edca9a82",
+      "provenance": [
+        "L-tfc-universal-uniqueness"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.UniversalUniqueness.NightFrac1",
+        "Conjectures.Tfc.UniversalUniqueness.NightFrac2",
+        "Conjectures.Tfc.UniversalUniqueness.NightFrac3"
+      ]
+    },
+    "Conjectures.Tfc.UniversalUniqueness.NightFrac5": {
+      "path": "lean/Conjectures/Tfc/UniversalUniqueness/NightFrac5.lean",
+      "sha256": "cfb5c67527dc21223914400706c3e395c659a2e87a4c6519dc73053e863b53ff",
+      "git_blob": "c9f7e547779ed4157ef6153bfd38ec69f284c5ed",
+      "provenance": [
+        "L-tfc-universal-uniqueness"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.UniversalUniqueness.NightFrac1",
+        "Conjectures.Tfc.UniversalUniqueness.NightFrac2",
+        "Conjectures.Tfc.UniversalUniqueness.NightFrac3",
+        "Conjectures.Tfc.UniversalUniqueness.NightFrac4",
+        "Conjectures.Tfc.Tf039.P2MassPotentialOrder"
+      ]
+    },
+    "Conjectures.Tfc.UniversalUniqueness.NightFrac6": {
+      "path": "lean/Conjectures/Tfc/UniversalUniqueness/NightFrac6.lean",
+      "sha256": "6fa3ab15ba1c0addd4fa1afb5758abadc2a67d624c2388f8f0b1f30775d7f292",
+      "git_blob": "21f094ff16bfa128343d431b4804bcc2942535cd",
+      "provenance": [
+        "L-tfc-universal-uniqueness"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.UniversalUniqueness.NightFrac1",
+        "Conjectures.Tfc.UniversalUniqueness.NightFrac2",
+        "Conjectures.Tfc.UniversalUniqueness.NightFrac5",
+        "Conjectures.Tfc.Tf000.Covariance",
+        "Conjectures.Tfc.Tf000.OriginalSymmetry",
+        "Conjectures.Tfc.Tf001.FinalRadialJump"
+      ]
+    },
+    "Conjectures.Tfc.UniversalUniqueness.NightHigh": {
+      "path": "lean/Conjectures/Tfc/UniversalUniqueness/NightHigh.lean",
+      "sha256": "7d411335ac1e0bc357d247fd99a5a9c9548d39858cb0603bacedaf93c111447a",
+      "git_blob": "28febbb90979b8dac595d5c51e62402e2751cf93",
+      "provenance": [
+        "L-tfc-universal-uniqueness"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.UniversalUniqueness.NightMass4",
+        "Conjectures.Tfc.Tf004"
+      ]
+    },
+    "Conjectures.Tfc.UniversalUniqueness.NightInitial": {
+      "path": "lean/Conjectures/Tfc/UniversalUniqueness/NightInitial.lean",
+      "sha256": "acb7f3b1799c191858382909bc05f394824b3f824524b3d27d7fbeed61c517a8",
+      "git_blob": "7ae02acd6eb44da33cd7357568f51fccc1680e3b",
+      "provenance": [
+        "L-tfc-universal-uniqueness"
+      ],
+      "imports": [
+        "Conjectures.Tfc.UniversalUniqueness.NightPath"
+      ]
+    },
+    "Conjectures.Tfc.UniversalUniqueness.NightMass1": {
+      "path": "lean/Conjectures/Tfc/UniversalUniqueness/NightMass1.lean",
+      "sha256": "a61a112b39abcabb225b3c946c94d7ca4e02abf0a32d58cec369b0020b9888bf",
+      "git_blob": "085fade9fa9b215cc32e0c47d8b2f04882895abc",
+      "provenance": [
+        "L-tfc-universal-uniqueness"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.Tf000.BallRadial",
+        "Conjectures.Tfc.Tf000.ConstraintConsequences",
+        "Conjectures.Tfc.Tf000.FixedCostInteraction",
+        "Conjectures.Tfc.Tf039.P2MassPotentialOrder",
+        "Conjectures.Tfc.Tf027.P2MassScaling"
+      ]
+    },
+    "Conjectures.Tfc.UniversalUniqueness.NightMass2": {
+      "path": "lean/Conjectures/Tfc/UniversalUniqueness/NightMass2.lean",
+      "sha256": "22447d95c0291ef18bd789db53a47555112b930bfad9470a265d098e0e588299",
+      "git_blob": "fc7b2c38503f345f5f1b0b3eeac2fde57aeadcdf",
+      "provenance": [
+        "L-tfc-universal-uniqueness"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.UniversalUniqueness.NightMass1"
+      ]
+    },
+    "Conjectures.Tfc.UniversalUniqueness.NightMass3": {
+      "path": "lean/Conjectures/Tfc/UniversalUniqueness/NightMass3.lean",
+      "sha256": "7cebce1c936523e42ae60b125aee6c45c69b1a253a4ae7f8883d67556d007c2e",
+      "git_blob": "544457de4f0dab0048c57351b9e09058f3db32fc",
+      "provenance": [
+        "L-tfc-universal-uniqueness"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.UniversalUniqueness.NightMass1",
+        "Conjectures.Tfc.UniversalUniqueness.NightMass2",
+        "Conjectures.Tfc.Tf000.Representatives"
+      ]
+    },
+    "Conjectures.Tfc.UniversalUniqueness.NightMass4": {
+      "path": "lean/Conjectures/Tfc/UniversalUniqueness/NightMass4.lean",
+      "sha256": "a6fa039545b395bd36b2fa126c2f9442b159524fcfc1c8f038aa45276e5f5978",
+      "git_blob": "e2553c5d51563e0499dcb9eeabd713b01d0728ec",
+      "provenance": [
+        "L-tfc-universal-uniqueness"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.UniversalUniqueness.NightMass1",
+        "Conjectures.Tfc.UniversalUniqueness.NightMass2",
+        "Conjectures.Tfc.UniversalUniqueness.NightMass3",
+        "Conjectures.Tfc.Tf000.OriginalSymmetry",
+        "Conjectures.Tfc.Tf001.FinalRadialJump"
+      ]
+    },
+    "Conjectures.Tfc.UniversalUniqueness.NightNewton1": {
+      "path": "lean/Conjectures/Tfc/UniversalUniqueness/NightNewton1.lean",
+      "sha256": "f3025086b55b426422b566f85b90279d83ca31ef7e644a844b928a536dacd5ad",
+      "git_blob": "dff14f65eb8884590366edefaf74cb2d1f5cd695",
+      "provenance": [
+        "L-tfc-universal-uniqueness"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.Tf000.KernelIntegrability",
+        "Conjectures.Tfc.Tf001.PotentialRegularity",
+        "Conjectures.Tfc.Tf004.SolutionPotential"
+      ]
+    },
+    "Conjectures.Tfc.UniversalUniqueness.NightNewton2": {
+      "path": "lean/Conjectures/Tfc/UniversalUniqueness/NightNewton2.lean",
+      "sha256": "6d82407173ece7dd6bf029e424606b5697e6c8778fb8e14dbc1644ea7fef7f47",
+      "git_blob": "02a31f336e42cb03bade63a7055de65051174494",
+      "provenance": [
+        "L-tfc-universal-uniqueness"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.UniversalUniqueness.NightNewton1",
+        "Conjectures.Tfc.Tf000.ShellAverages",
+        "Conjectures.Tfc.Tf001.FinalRadialJump",
+        "Conjectures.Tfc.Tf004.OriginalRepresentatives"
+      ]
+    },
+    "Conjectures.Tfc.UniversalUniqueness.NightNewton3": {
+      "path": "lean/Conjectures/Tfc/UniversalUniqueness/NightNewton3.lean",
+      "sha256": "0373238f44324c0836854780e9aecb8690d8d82b795c62c7de8826745e264a8f",
+      "git_blob": "8c117f23c8ffdda9a117ea8e13a8fb7826626ff5",
+      "provenance": [
+        "L-tfc-universal-uniqueness"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.UniversalUniqueness.NightNewton1",
+        "Conjectures.Tfc.UniversalUniqueness.NightNewton2",
+        "Conjectures.Tfc.Tf000.BoundaryScalar",
+        "Conjectures.Tfc.Tf004.OriginalRepresentatives"
+      ]
+    },
+    "Conjectures.Tfc.UniversalUniqueness.NightNewton4": {
+      "path": "lean/Conjectures/Tfc/UniversalUniqueness/NightNewton4.lean",
+      "sha256": "cdeaabbdab58f6f42a963cc1c6e68c91a2a65746a677ddcf2aba5fc8e89952f7",
+      "git_blob": "2b5240aad5ead151fcf70f9830a156c086fc02b6",
+      "provenance": [
+        "L-tfc-universal-uniqueness"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.UniversalUniqueness.NightNewton2",
+        "Conjectures.Tfc.UniversalUniqueness.NightNewton3"
+      ]
+    },
+    "Conjectures.Tfc.UniversalUniqueness.NightNewton5": {
+      "path": "lean/Conjectures/Tfc/UniversalUniqueness/NightNewton5.lean",
+      "sha256": "79051f3a0bd80ca7bb19157d55bb54a809c9850347c929db4ca615c9b0749545",
+      "git_blob": "616a071846918223d8a3a9db9fa6d26072189fca",
+      "provenance": [
+        "L-tfc-universal-uniqueness"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.UniversalUniqueness.NightNewton2",
+        "Conjectures.Tfc.UniversalUniqueness.NightNewton3",
+        "Conjectures.Tfc.UniversalUniqueness.NightNewton4",
+        "Conjectures.Tfc.Tf000.OriginalSymmetry",
+        "Conjectures.Tfc.Tf001.FinalRadialJump"
+      ]
+    },
+    "Conjectures.Tfc.UniversalUniqueness.NightNorth": {
+      "path": "lean/Conjectures/Tfc/UniversalUniqueness/NightNorth.lean",
+      "sha256": "de951590f5ca6114c29ad94e8faf07b2a3d35397ca048eb79b958e0b5d8c865d",
+      "git_blob": "3bb5c54d5cd6296721d61622dc8d53e08e21fa15",
+      "provenance": [
+        "L-tfc-universal-uniqueness"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.Tf015.AngularProfiles",
+        "Conjectures.Tfc.Tf001",
+        "Conjectures.Tfc.Tf004.OriginalInverse",
+        "Conjectures.Tfc.Tf039.P2MassPotentialOrder"
+      ]
+    },
+    "Conjectures.Tfc.UniversalUniqueness.NightPath": {
+      "path": "lean/Conjectures/Tfc/UniversalUniqueness/NightPath.lean",
+      "sha256": "b9629a6d6cf9322bdf20528cc4631d1cb6e7a07d9d9eca64010132f5e024e21d",
+      "git_blob": "f1c67d9bb9a2e620165cff4b765e4b633a7ceb2f",
+      "provenance": [
+        "L-tfc-universal-uniqueness"
+      ],
+      "imports": [
+        "Conjectures.Tfc.UniversalUniqueness.NightContact"
+      ]
+    },
+    "Conjectures.Tfc.UniversalUniqueness.NightSector": {
+      "path": "lean/Conjectures/Tfc/UniversalUniqueness/NightSector.lean",
+      "sha256": "a2cd18b8c7cde15a63efdbb57b73093343802b70f57af3c5de9838194da38984",
+      "git_blob": "613c0310128365f9428b2b8537cb01fbb62fb94e",
+      "provenance": [
+        "L-tfc-universal-uniqueness"
+      ],
+      "imports": [
+        "Conjectures.Tfc.UniversalUniqueness.NightInitial"
+      ]
+    },
+    "Conjectures.Tfc.UniversalUniqueness.NightSmall": {
+      "path": "lean/Conjectures/Tfc/UniversalUniqueness/NightSmall.lean",
+      "sha256": "0488ab66ec4b31bd2f83a2e34fe755eb750e5bacecdbd5046b703bb5323015f5",
+      "git_blob": "b030c9d5c9f9e22b8770a813575d319491c46a4c",
+      "provenance": [
+        "L-tfc-universal-uniqueness"
+      ],
+      "imports": [
+        "Mathlib",
+        "Conjectures.Tfc.Tf017"
+      ]
+    },
+    "Conjectures.Tfc.V2K3": {
+      "path": "lean/Conjectures/Tfc/V2K3.lean",
+      "sha256": "64b4d4f276ee1aa8ca45832f426be75dcf4655df00fb67d32bdc364653d80a5c",
+      "git_blob": "2f05a0c875ec07103e317afa65ec9ad70d5550c7",
+      "provenance": [
+        "L-tfc-v2-k3"
+      ],
+      "imports": [
+        "Mathlib.Analysis.InnerProductSpace.PiL2",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Integral",
+        "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+        "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+        "Mathlib.Topology.ContinuousMap.Bounded.ArzelaAscoli",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.Ring"
+      ]
+    }
+  },
+  "accepted": {
+    "L-tfc-universal-uniqueness": {
+      "id": "sub_f7dea43504a44f9f71c04b98b987b2e6",
+      "handle": "zhilizeng6648",
+      "uses_grh": false,
+      "theorem": "Conjectures.Tfc.UniversalUniqueness",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "rests_on": [],
+      "accepted_utc": "2026-12-13T10:36:49Z"
+    },
+    "L-tfc-tf-017": {
+      "id": "sub_d4319d95e368619504a71414ea6b0e24",
+      "handle": "zhilizeng6648",
+      "uses_grh": false,
+      "theorem": "Conjectures.Tfc.Tf017",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "rests_on": [],
+      "accepted_utc": "2026-12-12T22:31:13Z"
+    },
+    "L-tfc-tf-012": {
+      "id": "sub_bf571c92c4a2aa40a23fbb74ef5ed5f4",
+      "handle": "zhilizeng6648",
+      "uses_grh": false,
+      "theorem": "Conjectures.Tfc.Tf012",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "rests_on": [],
+      "accepted_utc": "2026-12-12T21:53:48Z"
+    },
+    "L-tfc-tf-023": {
+      "id": "sub_96457bdc081e2cf0856956a7cad96a2e",
+      "handle": "quietsmile",
+      "uses_grh": false,
+      "theorem": "Conjectures.Tfc.Tf023",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "rests_on": [],
+      "accepted_utc": "2026-12-12T14:49:05Z"
+    },
+    "L-tfc-tf-015": {
+      "id": "sub_ed6213a72e95fedcdbf270cb1e1f8c6d",
+      "handle": "kamyururi",
+      "uses_grh": false,
+      "theorem": "Conjectures.Tfc.Tf015",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "rests_on": [],
+      "accepted_utc": "2026-12-12T12:14:06Z"
+    },
+    "L-tfc-tf-022-04": {
+      "id": "sub_e218bbb605e57a3d5aeb6f599a9e718c",
+      "handle": "lmhy006",
+      "uses_grh": false,
+      "theorem": "Conjectures.Tfc.Tf022Part04",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "rests_on": [],
+      "accepted_utc": "2026-12-12T11:51:09Z"
+    },
+    "L-tfc-tf-022-05": {
+      "id": "sub_0fa96701bdcf0568ddd59f40812f8f22",
+      "handle": "tbbnozomi",
+      "uses_grh": false,
+      "theorem": "Conjectures.Tfc.Tf022Part05",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "rests_on": [],
+      "accepted_utc": "2026-12-12T11:44:47Z"
+    },
+    "L-tfc-tf-022-03": {
+      "id": "sub_a0e6b048f98521e364a50b9628f9634b",
+      "handle": "lmhy006",
+      "uses_grh": false,
+      "theorem": "Conjectures.Tfc.Tf022Part03",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "rests_on": [],
+      "accepted_utc": "2026-12-12T11:25:50Z"
+    },
+    "L-tfc-tf-022-02": {
+      "id": "sub_31f141ec90af225cede2046abc157391",
+      "handle": "lmhy006",
+      "uses_grh": false,
+      "theorem": "Conjectures.Tfc.Tf022Part02",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "rests_on": [],
+      "accepted_utc": "2026-12-12T11:02:18Z"
+    },
+    "L-tfc-tf-079-part-01": {
+      "id": "sub_edee5788e303567c7c759afcc4168b8b",
+      "handle": "kamyururi",
+      "uses_grh": false,
+      "theorem": "Conjectures.Tfc.Tf079Part01",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "rests_on": [],
+      "accepted_utc": "2026-12-12T10:57:58Z"
+    },
+    "L-tfc-tf-039": {
+      "id": "sub_e737386e22c40f50f7108c34c529d4c9",
+      "handle": "epiclolia",
+      "uses_grh": false,
+      "theorem": "Conjectures.Tfc.Tf039",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "rests_on": [],
+      "accepted_utc": "2026-12-12T03:07:02Z"
+    },
+    "L-tfc-tf-027": {
+      "id": "sub_e3d9714cf4b6bb01c3b468a9e1fb0850",
+      "handle": "chenran818",
+      "uses_grh": false,
+      "theorem": "Conjectures.Tfc.Tf027",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "rests_on": [],
+      "accepted_utc": "2026-12-12T03:06:56Z"
+    },
+    "L-tfc-tf-011-smooth-tests": {
+      "id": "sub_6eadd3b7a99672d2758befdc88d89bdc",
+      "handle": "zhilizeng6648",
+      "uses_grh": false,
+      "theorem": "Conjectures.Tfc.Tf011SmoothTests",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "rests_on": [],
+      "accepted_utc": "2026-12-12T20:25:08Z"
+    },
+    "L-tfc-tf-004": {
+      "id": "sub_ba5bb31e4a3d468ee1cc8513a389fefa",
+      "handle": "kamyururi",
+      "uses_grh": false,
+      "theorem": "Conjectures.Tfc.Tf004",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "rests_on": [],
+      "accepted_utc": "2026-12-11T15:53:29Z"
+    },
+    "L-tfc-remark11-sphere-transport": {
+      "id": "sub_d80b1adb5337889819b8000cebf17189",
+      "handle": "nero-oss",
+      "uses_grh": false,
+      "theorem": "Conjectures.Tfc.Remark11SphereTransport",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "rests_on": [],
+      "accepted_utc": "2026-12-11T15:49:12Z"
+    },
+    "L-tfc-tf-001": {
+      "id": "sub_d5a48bbcd65efed24fa91dc286a93ce8",
+      "handle": "kamyururi",
+      "uses_grh": false,
+      "theorem": "Conjectures.Tfc.Tf001",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "rests_on": [],
+      "accepted_utc": "2026-12-11T15:39:02Z"
+    },
+    "L-tfc-tf-000": {
+      "id": "sub_51f99dd40126925430e1bbdecf1f8197",
+      "handle": "kamyururi",
+      "uses_grh": false,
+      "theorem": "Conjectures.Tfc.Tf000",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "rests_on": [],
+      "accepted_utc": "2026-12-11T15:19:04Z"
+    },
+    "L-tfc-tf-046-smooth-tests": {
+      "id": "sub_b5010a3a5ee86bb995f2ede6af5683d6",
+      "handle": "kamyururi",
+      "uses_grh": false,
+      "theorem": "Conjectures.Tfc.Tf046SmoothTests",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "rests_on": [],
+      "accepted_utc": "2026-12-12T09:59:39Z"
+    },
+    "L-tfc-v2-k3": {
+      "id": "sub_b8597af967f519c431cc4f34270b0f51",
+      "handle": "zhenlongyuan",
+      "uses_grh": false,
+      "theorem": "Conjectures.Tfc.V2K3",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "rests_on": [],
+      "accepted_utc": "2026-12-11T13:42:48Z"
+    },
+    "L-tfc-shared-two-moment-crossing": {
+      "id": "sub_0bdbfdebbffe204001c79a42c71aa79c",
+      "handle": "seancorliss39-maker",
+      "uses_grh": false,
+      "theorem": "Conjectures.Tfc.SharedTwoMomentCrossing",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "rests_on": [],
+      "accepted_utc": "2026-12-11T13:13:47Z"
+    }
+  }
+}
