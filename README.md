@@ -1,5 +1,11 @@
 # Thomas–Fermi–Choquard ground states · 全参数基态唯一性
 
+**论文 · Preprint** [Universal Uniqueness of Ground States for the Thomas–Fermi–Choquard Equation (PDF)](paper/Universal-Uniqueness-TFC-Ground-States.pdf)
+
+Jianing Chen et al. · Zenodo v1 · 2026-12-20 · [DOI 10.5281/zenodo.25443830](https://doi.org/10.5281/zenodo.25443830) · [BibTeX](paper/chen2026tfc.bib)
+
+The authors cite [this Lean proof revision](https://github.com/OurGoldbachProofs/thomas-fermi-choquard-uniqueness/tree/428111cc29a5d096be5b74577acd60c6c0c2351c). The PDF is reproduced unchanged under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 论文原版仅提供 PDF。引用此版请用上方 DOI，其他版本见 [Zenodo 全版本记录](https://doi.org/10.5281/zenodo.25443829)。
+
 For the original Thomas–Fermi–Choquard model of [Greco, Huang, Liu and Moroz, §6.1](https://doi.org/10.1112/jlms.70115), two nonnegative global ground states at the same admissible parameters agree almost everywhere after a translation. The [formal theorem](lean/Conjectures/Tfc/UniversalUniqueness.lean#L9-L35) is `Conjectures.Tfc.UniversalUniqueness`. The final proof was submitted by **zhilizeng6648** and builds on the [community contributions](CREDITS.md).
 
 对原模型固定一组允许参数，任意两个非负全局基态只差一个平移，等式在几乎处处意义下成立。具体范围为
